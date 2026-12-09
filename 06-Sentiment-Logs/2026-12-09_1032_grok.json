@@ -1,0 +1,131 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -50,
+      "summary": "X is still dominated by fear after Bitcoin's slide from about $60k to the low $40ks, with capitulation talk, ETF outflows, a two-year-high of BTC deposits to Binance and the quantum-cryptography rumor as the main stories. A bounce of roughly 18% toward $47-48k has some accounts calling an accumulation bottom, but most mid-term reads still say bears are in control ahead of the Fed decision.",
+      "key_narratives": [
+        "Capitulation and bottom debate after the drop to about $41k",
+        "Exchange inflows to Binance at a two-year high seen as selling pressure",
+        "Unconfirmed rumor that AI models found a flaw in elliptic-curve cryptography",
+        "Fed decision today: expected 25 bp hike seen as priced in, guidance is the risk"
+      ],
+      "tags": [
+        "narrative/capitulation",
+        "narrative/exchange-inflows",
+        "narrative/quantum-risk",
+        "crowd/fear"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -40,
+      "summary": "Ethereum chatter is bearish after a breakdown below the $1,568-1,608 support zone left ETH near $1,400-1,450, with posts describing a bearish daily structure and a possible final shakeout at long-term support. The upcoming Glamsterdam upgrade test and talk of a post-quantum privacy hard fork are noted, but they are not shifting the crowd away from a defensive tone.",
+      "key_narratives": [
+        "Breakdown below major support, ETH around $1,450",
+        "Glamsterdam upgrade testing milestone on 15 Dec",
+        "Post-quantum and privacy hard-fork discussion",
+        "Long-term support test, possible one more shakeout"
+      ],
+      "tags": [
+        "narrative/support-breakdown",
+        "narrative/upgrade",
+        "crowd/defensive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "Solana posts focus on a breakdown below the $68 support toward about $59 and open interest near a yearly low, with several traders calling the bounce fragile and expecting more downside. A Solana treasury company still adding SOL is a minor offset, while most mid-term commentary points to weak catalysts and a bearish trend.",
+      "key_narratives": [
+        "Break below $68 support, SOL around $59",
+        "Open interest near a yearly low",
+        "Treasury buyer (DFDV) keeps adding SOL",
+        "Lack of bullish catalysts, fragile recovery"
+      ],
+      "tags": [
+        "narrative/support-breakdown",
+        "narrative/treasury-buying",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 25,
+      "summary": "Hyperliquid discussion stays constructive on fundamentals, highlighting large buybacks and burns, top blockchain revenue and HYPE/BTC reaching a new high on 6 Dec even as Bitcoin crashed. Some traders note HYPE has lagged on individual days and argue alts are overpriced if Bitcoin stays bearish, so the mid-term tone is bullish but not euphoric.",
+      "key_narratives": [
+        "Buyback-and-burn funded by protocol revenue",
+        "HYPE/BTC new all-time high on 6 Dec, relative strength vs BTC",
+        "NYSE 23/5 trading argued to be bullish for Hyperliquid volumes",
+        "Counter-view: altcoins overpriced if BTC stays bearish"
+      ],
+      "tags": [
+        "narrative/buybacks",
+        "narrative/relative-strength",
+        "crowd/fundamental-bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 10,
+      "summary": "Zcash is still framed on X as the quantum counter-trade: it held up while Bitcoin broke, Grayscale's Zcash ETF saw inflows, and Arthur Hayes is reported to have bought ZEC. Price has since slipped below $800 toward $750 and a few holders say they are stepping aside, so the crowd leans mildly bullish on the narrative rather than excited about price.",
+      "key_narratives": [
+        "Quantum-resistance and privacy narrative, relative strength vs BTC",
+        "Grayscale Zcash ETF inflows",
+        "Hayes reported buying ZEC and calling a BTC bottom",
+        "Price slipping below $800, coin-specific weakness"
+      ],
+      "tags": [
+        "narrative/quantum-resistance",
+        "narrative/etf-flows",
+        "crowd/mildly-bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -10,
+      "summary": "Gold talk is split between steady central-bank buying, led by China's 25th straight month of purchases, and a cautious price view ahead of a Fed hike, with many chart posts calling the weekly trend bearish. Speculative futures selling and Goldman cutting its gold forecasts keep the crowd from turning bullish, so the mood is slightly negative and wait-and-see.",
+      "key_narratives": [
+        "China central bank bought gold for 25 consecutive months",
+        "Fed hike and 2027 guidance seen as the main headwind",
+        "Institutional gold-futures selling and Goldman forecast cuts",
+        "Gold described as well below its peak despite official buying"
+      ],
+      "tags": [
+        "narrative/central-bank-buying",
+        "narrative/fed-hike",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -15,
+      "summary": "S&P 500 chatter is cautious ahead of today's expected 25 bp Fed hike, with widely shared reminders that the last two December Fed hikes were followed by fast selloffs and that short interest is at its lowest since 2018. A Tuesday rebound and improving market breadth are positives, but AI and Nvidia filing concerns keep the mid-term tone mildly bearish.",
+      "key_narratives": [
+        "Fed December hike and historical flash-crash comparisons",
+        "Low S&P 500 short interest flagged as complacency",
+        "AI trade doubts and Nvidia delayed 10-Q",
+        "Market breadth recovering, tech rebound on Tuesday"
+      ],
+      "tags": [
+        "narrative/fed-hike",
+        "narrative/ai-trade",
+        "crowd/cautious"
+      ]
+    }
+  ]
+}
