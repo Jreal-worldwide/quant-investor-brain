@@ -1,0 +1,144 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -70,
+      "summary": "X crowd mood around Bitcoin sits near capitulation, with posts citing a Fear & Greed reading of 7, a ~37% drop over 30 days to the high-$40Ks, record two-year Binance inflows and ETF outflows ahead of the Fed decision. A minority of analysts frame it as the late bear-market accumulation phase after an ~18% bounce from the lows, but most still lean 'sell the rise'.",
+      "key_narratives": [
+        "Extreme fear / capitulation readings",
+        "Exchange inflows at 2-year high",
+        "ETF outflows vs partial inflow return",
+        "Quantum/ECC security worries",
+        "FOMC hike risk",
+        "Accumulation-phase bottom calls"
+      ],
+      "tags": [
+        "narrative/capitulation",
+        "narrative/quantum-risk",
+        "crowd/extreme-fear",
+        "catalyst/fomc",
+        "flows/etf-outflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -65,
+      "summary": "Ethereum chatter is bearish after a break of a major long-term trendline and a slide to multi-year lows around $1,400–1,450, with intraday double-bottom hopes but a still-bearish higher-timeframe trend. Upgrade narratives (Glamsterdam targeted for Jan 2027, Vitalik's push for a privacy hard fork) and reports of an elliptic-curve flaw found by AI models add mixed mid-term catalysts.",
+      "key_narratives": [
+        "Long-term trendline breakdown",
+        "Multi-year low near $1,400",
+        "Glamsterdam upgrade timeline",
+        "Privacy hard-fork proposal",
+        "ECC/quantum security headlines"
+      ],
+      "tags": [
+        "narrative/breakdown",
+        "narrative/upgrades",
+        "narrative/quantum-risk",
+        "crowd/fear",
+        "catalyst/fomc"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -65,
+      "summary": "Solana sentiment is defensive with price near $60, open interest near a yearly low and posts about spot ETF outflows and possible downside toward $50. The main bullish counterpoint is DeFi Development Corp's thirteenth straight week of SOL treasury accumulation; much of the sample was generic multi-asset or token-shill posts.",
+      "key_narratives": [
+        "Price near $60 after losing $68 support",
+        "OI at yearly low",
+        "Spot ETF outflows",
+        "Treasury-company accumulation"
+      ],
+      "tags": [
+        "narrative/etf-outflows",
+        "narrative/treasury-buying",
+        "crowd/fear",
+        "sample/spam-heavy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "Hyperliquid's revenue and buyback narrative stays strong on X (tens of millions in weekly buybacks, 'Visa of crypto' theses, six-month targets near $100), but price logged its lowest daily close since August near $58. Bears point to large team unlocks and notable traders shorting HYPE on the view that revenue won't offset a bearish BTC.",
+      "key_narratives": [
+        "Buyback and burn pace",
+        "Revenue-multiple thesis",
+        "Lowest close since August",
+        "Team token unlocks",
+        "KOL shorts on alt overvaluation"
+      ],
+      "tags": [
+        "narrative/buybacks",
+        "narrative/unlocks",
+        "crowd/divided",
+        "positioning/kol-shorts"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 20,
+      "summary": "Zcash is one of the few assets with a positive narrative on X, riding 'quantum panic' week through NU8 Bonsai post-quantum signatures and a near-unanimous coinholder vote, with posts noting outperformance vs BTC over 12 months. Tone is tempered by a ~40% monthly drawdown, the first Grayscale ZEC ETF outflow and some traders shorting or exiting.",
+      "key_narratives": [
+        "Post-quantum upgrade (NU8/Bonsai)",
+        "Privacy as quantum hedge",
+        "Outperformance vs BTC",
+        "Grayscale ETF first outflow",
+        "Monthly drawdown"
+      ],
+      "tags": [
+        "narrative/quantum-resistance",
+        "narrative/privacy",
+        "crowd/optimistic",
+        "flows/etf-outflow"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": 10,
+      "summary": "Gold sentiment is mildly constructive, anchored by PBoC buying for a 25th straight month, China moving to third-largest official reserves and 'bullion as the true safe haven vs quantum-exposed Bitcoin' takes, with gold near $3,760. Offsetting this, posts cite falling ETF holdings, an expected Fed hike, high real yields and institutional views that pressure may persist for months after a heavy 2026 selloff.",
+      "key_narratives": [
+        "Central-bank accumulation (PBoC 25 months)",
+        "Safe haven vs crypto quantum risk",
+        "ETF holdings falling",
+        "Fed hike and high real yields"
+      ],
+      "tags": [
+        "narrative/central-bank-buying",
+        "narrative/safe-haven",
+        "crowd/cautious",
+        "catalyst/fomc"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "US equity chatter is cautious-bearish ahead of an expected Fed rate hike, with widely shared posts comparing the ~8% drawdown to the 2018 playbook and recalling December-hike flash crashes, plus AI/Nvidia risk. A tech-led rebound session offers some relief, but breadth is described as weak.",
+      "key_narratives": [
+        "Expected Fed rate hike",
+        "2018 sell-off analogy",
+        "AI/Nvidia concentration risk",
+        "Narrow breadth on rebounds"
+      ],
+      "tags": [
+        "narrative/fed-hike",
+        "narrative/ai-risk",
+        "crowd/cautious",
+        "catalyst/fomc"
+      ]
+    }
+  ]
+}
