@@ -1,0 +1,141 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -62,
+      "summary": "X crowd remains in deep fear after the crash from the $126K ATH to ~$41K, with Fear & Greed cited at 4–7, record Binance inflows read as capitulation, and quantum-security jitters plus an expected Fed hike weighing on tone. A growing contrarian camp calls it the late-bear accumulation phase (Economist 'Bitcoin dead' signal, 400-WMA, $418M ETF inflow day), but many still frame the bounce to ~$48K as sell-the-rip into $49–52K.",
+      "key_narratives": [
+        "Capitulation/extreme fear after crash to ~$41K",
+        "Quantum-security FUD on ECC",
+        "Fed rate hike Dec 9 and two more priced for 2027",
+        "Contrarian bottom/accumulation calls and ETF inflows return",
+        "Record Binance exchange inflows"
+      ],
+      "tags": [
+        "narrative/capitulation",
+        "narrative/quantum-risk",
+        "narrative/fed-hike",
+        "crowd/extreme-fear",
+        "crowd/contrarian-bottom-calls"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -55,
+      "summary": "ETH sentiment is bearish with price below ~$1,450, a bearish daily structure, and the same quantum and Fed-hike fears hitting BTC. Some constructive talk around the Glamsterdam testnet milestone (Dec 15) and Vitalik's post-quantum/privacy hard-fork push, but sample was noisy with template forecast posts.",
+      "key_narratives": [
+        "Bearish structure below $1,450",
+        "Glamsterdam upgrade testnet Dec 15",
+        "Post-quantum/privacy fast-tracked hard fork",
+        "Long-term support test"
+      ],
+      "tags": [
+        "narrative/upgrade-catalyst",
+        "narrative/quantum-risk",
+        "crowd/bearish",
+        "crowd/fear"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -52,
+      "summary": "Solana talk is bearish near ~$60, with open interest near yearly lows, ETF-outflow worries and a whale moving ~959K SOL to exchanges. The main counterweight is treasury accumulation (DeFi Development Corp's 13 straight weeks of buying); the sample was spam-heavy with token shills and forecast templates.",
+      "key_narratives": [
+        "Price ~$60, broke $68 support",
+        "Open interest near yearly low",
+        "Treasury company steady accumulation",
+        "ETF outflow and whale exchange deposits"
+      ],
+      "tags": [
+        "narrative/treasury-accumulation",
+        "narrative/etf-flows",
+        "crowd/bearish",
+        "crowd/spam-heavy-sample"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": -10,
+      "summary": "HYPE is the relative-strength name in the crash: posts highlight record weekly holder revenue (~$32.8M) and ~$95M in 30-day buybacks, with HYPE only ~5% down in December versus BTC -16%. Tone is tempered by its lowest daily close since August (~$58), a bearish weekly chart, team unlock concerns (~$621M) and a notable KOL short.",
+      "key_narratives": [
+        "Record holder revenue and buybacks",
+        "Relative strength vs majors in December",
+        "Lowest daily close since August",
+        "Team unlocks overhang",
+        "KOL shorting overpriced alts"
+      ],
+      "tags": [
+        "narrative/buyback",
+        "narrative/revenue",
+        "narrative/token-unlocks",
+        "crowd/mixed",
+        "crowd/relative-strength"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 30,
+      "summary": "ZEC is framed as the winner of 'quantum panic week', with NU8/Bonsai quantum-resistant signatures in testing (99.9% holder approval) and price ~$758 outperforming BTC and ETH. Bullish KOL hype is loud and somewhat shill-flavored, while a first Grayscale ZEC ETF outflow, a recent -40% month and a few bearish takes keep it short of euphoria.",
+      "key_narratives": [
+        "Post-quantum NU8/Bonsai upgrade",
+        "Privacy + quantum narrative vs BTC",
+        "Outperformance during crypto crash",
+        "First Grayscale ZEC ETF outflow"
+      ],
+      "tags": [
+        "narrative/quantum-resistance",
+        "narrative/privacy",
+        "crowd/bullish",
+        "crowd/kol-hype"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": 5,
+      "summary": "Gold sentiment is cautiously neutral after a sharp 2026 pullback from record 2025 highs to ~$3,760, with ETF holdings falling and institutions selling futures. Persistent central-bank buying (China's 25-month streak, Poland raising its target to 1,000t) is the dominant bullish mid-term narrative; sample included repetitive report posts.",
+      "key_narratives": [
+        "Central bank buying (China, Poland)",
+        "2026 pullback after record 2025",
+        "ETF outflows and futures selling",
+        "Fed hike pressure on real yields"
+      ],
+      "tags": [
+        "narrative/central-bank-buying",
+        "narrative/safe-haven",
+        "crowd/neutral",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -20,
+      "summary": "Equity chatter is cautious ahead of the expected Fed 25 bp hike, with widely shared comparisons to December 2018 and 2022 hike-driven selloffs and the S&P ~8% off its peak near 7.2K. Rebound days led by tech and software and Nvidia's 10-Q filing deadline are the near-term catalysts, so the tone is nervous rather than panicked.",
+      "key_narratives": [
+        "Fed hike under Warsh; 2018 playbook fears",
+        "S&P ~8% off peak, 7.2K support",
+        "Nvidia 10-Q deadline and AI concerns",
+        "Tech/software rebound days"
+      ],
+      "tags": [
+        "narrative/fed-hike",
+        "narrative/ai-concerns",
+        "crowd/cautious",
+        "crowd/bearish-lean"
+      ]
+    }
+  ]
+}
