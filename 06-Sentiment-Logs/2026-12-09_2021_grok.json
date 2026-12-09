@@ -1,0 +1,135 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -55,
+      "summary": "X crowd is deep in fear: posts cite Binance inflows at a 2-year high (~81.5k BTC in 3 days), Extreme Fear readings, Polymarket odds of $40k in December, and a 25 bp Fed hike today. A minority of KOLs frame this as late-bear accumulation/Wyckoff bottoming and note ETF inflows returning, but most still call for sell-on-rise below $50k.",
+      "key_narratives": [
+        "capitulation inflows to exchanges",
+        "Fed December hike",
+        "late-bear accumulation thesis",
+        "ETF inflows returning",
+        "quantum-risk fear"
+      ],
+      "tags": [
+        "narrative/capitulation",
+        "narrative/macro-fed",
+        "crowd/fear",
+        "crowd/contrarian-bottom-calls"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -35,
+      "summary": "ETH talk centers on testing long-term support and the upcoming Glamsterdam upgrade (Hoodi testnet milestone Dec 15), with cautious 'don't buy just for the date' tones. The sample is fairly thin and dominated by general Fed/BTC macro posts, so ETH-specific conviction is low.",
+      "key_narratives": [
+        "Glamsterdam upgrade",
+        "long-term support test",
+        "Fed hike macro pressure"
+      ],
+      "tags": [
+        "narrative/upgrade",
+        "narrative/macro-fed",
+        "crowd/cautious",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -50,
+      "summary": "SOL sentiment is bearish: price near $60 after breaking $68 support, open interest near yearly lows, and posts warning of a $50 flush and ETF outflows. The main bullish counterpoint is DeFi Development Corp's 13th straight week of treasury accumulation (~2.63M SOL).",
+      "key_narratives": [
+        "breakdown below $68 support",
+        "OI at yearly low",
+        "DeFi Dev Corp treasury accumulation",
+        "ETF outflow worries"
+      ],
+      "tags": [
+        "narrative/treasury-accumulation",
+        "narrative/technical-breakdown",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 25,
+      "summary": "HYPE is a relative-strength story on X: record weekly holder revenue ($32.8M for Nov 30–Dec 6) and heavy buybacks/burns drive 'crypto's Visa' and revenue-multiple theses. Pushback focuses on ~$621M in team unlocks, keeping the tone constructive rather than euphoric.",
+      "key_narratives": [
+        "record weekly revenue",
+        "buyback and burn",
+        "team unlock overhang",
+        "revenue-multiple valuation"
+      ],
+      "tags": [
+        "narrative/revenue",
+        "narrative/buyback",
+        "crowd/constructive",
+        "risk/unlocks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 40,
+      "summary": "ZEC is the standout bullish narrative: quantum fear around Bitcoin is pushing a privacy + post-quantum rotation story (NU8 measures backed 99.9%+, Bonsai testnet, accelerated PQ roadmap), and some KOLs post hype-heavy calls. Price around $760 after a ~6% pullback and a few traders exiting temper outright mania.",
+      "key_narratives": [
+        "post-quantum roadmap",
+        "quantum-fear rotation from BTC",
+        "privacy catch-up trade",
+        "NU8 / Bonsai testnet"
+      ],
+      "tags": [
+        "narrative/quantum",
+        "narrative/privacy",
+        "crowd/bullish",
+        "crowd/kol-hype"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -10,
+      "summary": "Gold sentiment is subdued after a large 2026 round trip (peak near $5,600, now around $3,760–3,800), with silver down ~70% on the year souring the metals crowd. Central-bank buying (Poland raising its target to 1,000 t) and an AI/quantum-to-gold rotation idea give some support, but the sample is thin and partly repetitive reports.",
+      "key_narratives": [
+        "2026 round-trip selloff",
+        "central bank buying (Poland)",
+        "Fed decision / yields",
+        "crypto-to-gold rotation idea"
+      ],
+      "tags": [
+        "narrative/central-banks",
+        "narrative/macro-fed",
+        "crowd/subdued",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "Equity X is anxious ahead of the Fed hike: the most-engaged posts compare the setup to 2018 and 2022 December hikes followed by sharp drops, with the S&P ~8% off its peak. Tech/chip bounces and Nvidia filing risk keep the mood choppy rather than panicked.",
+      "key_narratives": [
+        "December Fed hike crash analogs",
+        "2018 playbook drawdown",
+        "Nvidia 10-Q deadline",
+        "tech/chip rebound"
+      ],
+      "tags": [
+        "narrative/macro-fed",
+        "narrative/ai-risk",
+        "crowd/anxious"
+      ]
+    }
+  ]
+}
