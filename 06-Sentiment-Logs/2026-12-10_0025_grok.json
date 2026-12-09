@@ -1,0 +1,139 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -55,
+      "summary": "X crowd mood around BTC remains deep in fear after the crash from ~$126K ATH to ~$41K, with Fear & Greed readings in single digits, record Binance inflows and the Fed's 25bp hike framing the macro as risk-off. A growing minority of KOLs now argue capitulation/accumulation-phase bottoming as BTC bounced to ~$47-48K and ETF inflows returned, but many still call it a sell-the-rally bounce.",
+      "key_narratives": [
+        "Extreme fear / capitulation after drop to ~$41K",
+        "Quantum-security FUD",
+        "Fed hike to 4.25% with hawkish 2027 path",
+        "ETF inflows returning",
+        "Bottom vs one-more-leg-down debate"
+      ],
+      "tags": [
+        "narrative/quantum-risk",
+        "narrative/fed-hike",
+        "crowd/extreme-fear",
+        "crowd/bottom-calling",
+        "flows/etf-inflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "ETH sentiment is bearish with price around $1,400-1,500, posts describing a bearish higher-timeframe trend and quantum fears putting Ethereum in 'war mode'. Some mid-term hope centres on the Glamsterdam upgrade (Dec 15 testnet milestone) and post-quantum roadmap acceleration, though most posters caution against buying the upgrade news.",
+      "key_narratives": [
+        "Quantum fears and post-quantum hard-fork push",
+        "Glamsterdam upgrade timeline",
+        "Long-term support test near $1,400",
+        "Fed hike pressure on risk assets"
+      ],
+      "tags": [
+        "narrative/quantum-risk",
+        "narrative/upgrade",
+        "crowd/fear",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "SOL chatter is mostly bearish after a breakdown toward ~$60-62, with posts flagging ETF outflows and fragile recoveries on short timeframes. The main bullish counterpoint is DeFi Development Corp's 13th straight week of treasury accumulation (~2.63M SOL), cited as conviction buying in a falling market.",
+      "key_narratives": [
+        "Breakdown below ~$68 support",
+        "Spot ETF outflows",
+        "DeFi Dev Corp treasury accumulation",
+        "Weak-bounce / lower-low expectations"
+      ],
+      "tags": [
+        "narrative/treasury-buying",
+        "flows/etf-outflows",
+        "crowd/fear",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 20,
+      "summary": "HYPE stands out as a relative-strength name on X, with posts highlighting record weekly holder revenue (~$32.8M) and ~$88-96M in 30-day buybacks/burns, plus December performance much better than BTC/ETH/SOL. Tone is constructive rather than euphoric, and a few posts flag a bearish weekly chart until key levels are reclaimed; the sample is partly dominated by Hyperliquid-focused accounts.",
+      "key_narratives": [
+        "Record holder revenue",
+        "Aggressive buyback and burn",
+        "Relative strength vs majors",
+        "Revenue-multiple / 'crypto Visa' thesis"
+      ],
+      "tags": [
+        "narrative/buyback",
+        "narrative/revenue",
+        "crowd/constructive",
+        "crowd/relative-strength"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 40,
+      "summary": "ZEC is the clearest bullish narrative in the sample, with privacy + post-quantum readiness (Bonsai signatures on NU8 testnet, ~99.9% coinholder support) framing it as a winner of the quantum-panic week while BTC sells off. Some posts lean toward hype and shilling, and others note ZEC is still down ~40% on the month, so sentiment is optimistic but not full mania.",
+      "key_narratives": [
+        "Post-quantum roadmap acceleration (NU8/Bonsai)",
+        "Privacy as hedge in quantum panic",
+        "Outperformance vs BTC/ETH",
+        "Catch-up trade to Bitcoin thesis"
+      ],
+      "tags": [
+        "narrative/quantum-resistance",
+        "narrative/privacy",
+        "crowd/optimistic",
+        "crowd/shill-risk"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": 5,
+      "summary": "Gold sentiment is roughly neutral-to-mildly constructive: it trades near ~$3,760 after a ~33% drawdown from its early-2026 record, with a modest December rebound and flows partly rotating from crypto on quantum fears. Persistent central-bank buying (e.g., Poland raising its target to 1,000t, China reserves) supports the mid-term case, while the hawkish Fed and falling ETF holdings cap enthusiasm.",
+      "key_narratives": [
+        "Central bank accumulation",
+        "Drawdown from ~$5,600 record",
+        "Hawkish Fed / real yields pressure",
+        "Crypto-to-gold rotation on quantum scare"
+      ],
+      "tags": [
+        "narrative/central-banks",
+        "narrative/fed-hike",
+        "crowd/neutral",
+        "crowd/recovering"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -10,
+      "summary": "S&P 500 chatter is cautious rather than panicked: the Fed hiked 25bp to 4.25% with more hikes signalled for 2027, while indices closed roughly flat to mixed around 7,250. Widely shared posts warn that past December hikes preceded sharp drops, and Nvidia/AI-related worries add to a mild risk-off tilt.",
+      "key_narratives": [
+        "Fed 25bp hike and hawkish 2027 dots",
+        "December-hike flash crash precedent",
+        "Nvidia / AI concentration risk",
+        "Tech rebound vs breadth weakness"
+      ],
+      "tags": [
+        "narrative/fed-hike",
+        "narrative/ai-risk",
+        "crowd/cautious",
+        "crowd/mild-fear"
+      ]
+    }
+  ]
+}
