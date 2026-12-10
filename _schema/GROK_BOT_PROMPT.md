@@ -1,51 +1,49 @@
-# xAI Grok Bot -> Quant 2.0 Sentiment Connector
+# xAI Grok Bot -> Quant 2.0 Multi-Horizon Sentiment Connector (v2)
 
-Paste the prompt below into your **xAI Grok Bot** scheduled task (e.g., every 4–6 hours).
-Quant 2.0 supports **BOTH** automatic drop-folder sync (Option A — zero open ports!) AND direct webhook POST (Option B).
+Paste this updated prompt into your **xAI Grok Bot** scheduled task (every 4 hours).
+It outputs **3 matched horizons per asset** (`short` = 24h tactical, `mid` = 1–6M priority, `long` = 6–18M cycle) into `https://github.com/Jreal-worldwide/quant-investor-brain.git` (`main`).
 
 ---
 
-## Option A — Drop JSON into GitHub-Synced `06-Sentiment-Logs/` (Recommended, Zero Open Ports)
-Give your Grok Bot push access to your Investor Brain GitHub repo and paste this prompt:
-
 ```text
-Every 4 hours, scan live X/Twitter sentiment for BTC, ETH, SOL, HYPE, ZEC, GOLD, and SP500.
-Focus on mid-term (1-6 month) narrative shifts, KOL/whale positioning tone, euphoria vs panic extremes, and major catalysts.
+Every 4 hours, scan live X/Twitter sentiment for BTC, ETH, SOL, HYPE, ZEC, GOLD, and SP500 across THREE separate horizons for each asset:
+1. "short" (24h tactical mood: intraday reactions, breaking news, short-term fear/greed spikes)
+2. "mid" (1–6 month priority mood: swing narratives, ETF/liquidity flows, positioning debates, capitulation vs euphoria)
+3. "long" (6–18 month macro/cycle mood: structural adoption, cycle top/bottom conviction, secular thesis)
 
-Write a JSON file to `06-Sentiment-Logs/YYYY-MM-DD_HHMM_grok.json` with this exact schema:
+Write ONE JSON file to `06-Sentiment-Logs/YYYY-MM-DD_HHMM_grok.json` containing 21 reading objects (7 assets × 3 horizons) using this exact schema:
 {
   "readings": [
     {
       "source": "grok_bot",
       "asset": "BTC",
+      "horizon": "short",
+      "score": -30,
+      "summary": "1-2 sentence read of 24h X mood and immediate catalyst.",
+      "key_narratives": ["Post-Fed bounce", "CPI volatility watch"],
+      "tags": ["horizon/24h", "narrative/cpi"]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
       "horizon": "mid",
-      "score": 42,
-      "summary": "2-sentence read of current X crowd mood and why it shifted.",
-      "key_narratives": ["ETF inflows accelerating", "Retail still skeptical"],
-      "tags": ["narrative/etf-flows", "crowd/disbelief"]
+      "score": -55,
+      "summary": "1-2 sentence read of 1-6M mid-term X mood and positioning.",
+      "key_narratives": ["Capitulation phase debate", "Exchange inflows"],
+      "tags": ["horizon/mid", "crowd/fear"]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 25,
+      "summary": "1-2 sentence read of 6-18M structural cycle conviction on X.",
+      "key_narratives": ["Sovereign & institutional adoption intact"],
+      "tags": ["horizon/long", "narrative/cycle"]
     }
   ]
 }
+
 Scoring scale: -100 (extreme capitulation/panic) to +100 (extreme euphoria/mania), 0 = neutral.
-Commit and push cleanly to the repo.
+Commit and push cleanly to `main` on https://github.com/Jreal-worldwide/quant-investor-brain.git.
 ```
-
-## Option B — Direct HTTP Webhook (`POST /api/sentiment/ingest`)
-If you expose `http://127.0.0.1:8765` via Cloudflare Tunnel / Tailscale Funnel and set `SENTIMENT_INGEST_TOKEN` in `.env`, have Grok Bot POST each asset object directly:
-
-```bash
-curl -X POST "https://<your-tunnel-url>/api/sentiment/ingest" \
-  -H "Authorization: Bearer $SENTIMENT_INGEST_TOKEN" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "source": "grok_bot",
-    "asset": "BTC",
-    "horizon": "mid",
-    "score": 42,
-    "summary": "Smart money accumulating while retail remains skeptical.",
-    "key_narratives": ["ETF inflows", "Spot bid returning"],
-    "tags": ["narrative/etf-flows"]
-  }'
-```
-
-Quant 2.0 automatically computes **24h Sentiment Velocity**, detects **Price/Sentiment Divergence** (`EUPHORIA_TOP_RISK` / `CAPITULATION_BOTTOM_OPPORTUNITY`), archives a linked Obsidian note, and **auto-grades Grok's 1w & 1m hit rate**.
