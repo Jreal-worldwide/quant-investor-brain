@@ -28,12 +28,35 @@ tags:
 - asset/sol
 - asset/sp500
 - asset/zec
+- cycle/bottom-forming
 - horizon/midterm-1-6m
 - kind/article
 - liquidity
 - macro
+- macro/fed-rates
+- macro/geopolitics-tariffs
+- macro/inflation-cpi
+- macro/liquidity-tightening
+- macro/recession-growth
+- narrative/ai-compute
+- narrative/regulatory-policy
+- narrative/rwa-defi
 - priority/tier-1
+- regime/falling-knife
 - source/jeremy
+market_fingerprint:
+  primary_asset: BTC
+  price: 47551.0
+  chg_24h_pct: -1.71
+  ret_30d_pct: null
+  crowd_mid: -40.0
+  flow_mid: -38.7
+  regime_mid: FALLING_KNIFE
+  crowd_short: -15.0
+  flow_short: -38.7
+  regime_short: BEAR_TREND
+  funding_8h_pct: 0.00115
+  cb_premium_bps: -3.57
 ---
 
 # tighter liquidity
@@ -93,5 +116,13 @@ Bessent has already called for a "grand economic reordering" on the scale of Bre
 
 "Higher for longer" is here to stay. If borrowing keeps getting more expensive, the AI boom could be the first domino to fall, and the rest of the economy could follow.
 
+## Market Fingerprint
+- **Asset:** `BTC` | **Price:** `47551.0` | **24h:** `-1.71%` | **30d:** `None%`
+- **Mid-Term (1–6M):** Crowd `-40.0` | Real Flow `-38.7` | Regime `FALLING_KNIFE`
+- **Tactical (24h):** Crowd `-15.0` | Flow `-38.7` | Funding `0.00115`
+
+## Neural Echoes (Similar Past Scenarios)
+- **21% match** · [[2026-12-09_intel_a2470f989ad0_crypto-stance-deep-accumulation-10-100]] (2026-12-09) — _concepts: holding, market, scale_
+
 ---
-Tags: #asset/btc #asset/eth #asset/gold #asset/hype #asset/macro #asset/sol #asset/sp500 #asset/zec #horizon/midterm-1-6m #kind/article #liquidity #macro #priority/tier-1 #source/jeremy
+Tags: #asset/btc #asset/eth #asset/gold #asset/hype #asset/macro #asset/sol #asset/sp500 #asset/zec #cycle/bottom-forming #horizon/midterm-1-6m #kind/article #liquidity #macro #macro/fed-rates #macro/geopolitics-tariffs #macro/inflation-cpi #macro/liquidity-tightening #macro/recession-growth #narrative/ai-compute #narrative/regulatory-policy #narrative/rwa-defi #priority/tier-1 #regime/falling-knife #source/jeremy

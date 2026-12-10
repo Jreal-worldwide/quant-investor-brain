@@ -25,13 +25,29 @@ tags:
 - asset/sol
 - asset/zec
 - conviction/10-of-100
+- cycle/accumulation
+- flow/whale-accumulation
 - horizon/longterm-6-18m
 - horizon/midterm-1-6m
 - kind/thought
 - macro/accumulation-zone
 - priority/tier-1
+- regime/falling-knife
 - source/jeremy
 - stance/accumulating
+market_fingerprint:
+  primary_asset: BTC
+  price: 47551.0
+  chg_24h_pct: -1.71
+  ret_30d_pct: null
+  crowd_mid: -40.0
+  flow_mid: -38.7
+  regime_mid: FALLING_KNIFE
+  crowd_short: -15.0
+  flow_short: -38.7
+  regime_short: BEAR_TREND
+  funding_8h_pct: 0.00115
+  cb_premium_bps: -3.57
 ---
 
 # Crypto Stance: Deep Accumulation (10/100)
@@ -40,5 +56,13 @@ tags:
 
 Jeremy Tier-1 priority stance across crypto: ACCUMULATING strongly. On a 0-100 scale where 0-30 is accumulating and 70-100 is selling, we are at 10 right now (maps to -0.80 'accumulating' on PW Oracle -1..+1 gauge). Do not default to 'holding' while market fear is extreme.
 
+## Market Fingerprint
+- **Asset:** `BTC` | **Price:** `47551.0` | **24h:** `-1.71%` | **30d:** `None%`
+- **Mid-Term (1–6M):** Crowd `-40.0` | Real Flow `-38.7` | Regime `FALLING_KNIFE`
+- **Tactical (24h):** Crowd `-15.0` | Flow `-38.7` | Funding `0.00115`
+
+## Neural Echoes (Similar Past Scenarios)
+- **54% match** · [[2026-12-10_intel_945bbbb4a737_tighter-liquidity]] (2026-12-10) — _tags: regime/falling-knife; concepts: holding, market, scale; market state 100% alike_
+
 ---
-Tags: #asset/btc #asset/eth #asset/hype #asset/sol #asset/zec #conviction/10-of-100 #horizon/longterm-6-18m #horizon/midterm-1-6m #kind/thought #macro/accumulation-zone #priority/tier-1 #source/jeremy #stance/accumulating
+Tags: #asset/btc #asset/eth #asset/hype #asset/sol #asset/zec #conviction/10-of-100 #cycle/accumulation #flow/whale-accumulation #horizon/longterm-6-18m #horizon/midterm-1-6m #kind/thought #macro/accumulation-zone #priority/tier-1 #regime/falling-knife #source/jeremy #stance/accumulating
