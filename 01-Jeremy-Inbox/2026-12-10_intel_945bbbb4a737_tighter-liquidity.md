@@ -6,7 +6,7 @@ author: jeremy
 priority: TIER_1
 visibility: PRIVATE
 kind: article
-stance_hint: NEUTRAL
+stance_hint: BEARISH
 assets:
 - BTC
 - ETH
@@ -61,7 +61,7 @@ market_fingerprint:
 
 # tighter liquidity
 
-**Priority:** `TIER_1` | **Author:** `jeremy` | **Stance Hint:** `NEUTRAL` | **Hubs:** [[BTC]] [[ETH]] [[SOL]] [[HYPE]] [[ZEC]] [[GOLD]] [[SP500]] [[MACRO]]
+**Priority:** `TIER_1` | **Author:** `jeremy` | **Stance Hint:** `BEARISH` | **Hubs:** [[BTC]] [[ETH]] [[SOL]] [[HYPE]] [[ZEC]] [[GOLD]] [[SP500]] [[MACRO]]
 
 **The Fed Just Made the AI Boom a Lot More Expensive**
 
@@ -116,13 +116,16 @@ Bessent has already called for a "grand economic reordering" on the scale of Bre
 
 "Higher for longer" is here to stay. If borrowing keeps getting more expensive, the AI boom could be the first domino to fall, and the rest of the economy could follow.
 
+## AI Read (Article / Chart Vision)
+Fed's 0.25% rate hike plus two more projected for 2027 enforces "higher for longer," sharply raising borrowing costs for the AI boom. AI data-center projects (needing ~$1T debt) become unviable at 17% borrowing rates, threatening chip demand, valuations, and the entire supply chain. This undermines Bessent's plan to grow out of $40T U.S. debt via AI productivity and signals broader growth and liquidity risks.
+
 ## Market Fingerprint
 - **Asset:** `BTC` | **Price:** `47551.0` | **24h:** `-1.71%` | **30d:** `None%`
 - **Mid-Term (1–6M):** Crowd `-40.0` | Real Flow `-38.7` | Regime `FALLING_KNIFE`
 - **Tactical (24h):** Crowd `-15.0` | Flow `-38.7` | Funding `0.00115`
 
 ## Neural Echoes (Similar Past Scenarios)
-- **21% match** · [[2026-12-09_intel_a2470f989ad0_crypto-stance-deep-accumulation-10-100]] (2026-12-09) — _concepts: holding, market, scale_
+- **54% match** · [[2026-12-09_intel_a2470f989ad0_crypto-stance-deep-accumulation-10-100]] (2026-12-09) — _tags: regime/falling-knife; concepts: holding, market, scale; market state 100% alike_
 
 ---
 Tags: #asset/btc #asset/eth #asset/gold #asset/hype #asset/macro #asset/sol #asset/sp500 #asset/zec #cycle/bottom-forming #horizon/midterm-1-6m #kind/article #liquidity #macro #macro/fed-rates #macro/geopolitics-tariffs #macro/inflation-cpi #macro/liquidity-tightening #macro/recession-growth #narrative/ai-compute #narrative/regulatory-policy #narrative/rwa-defi #priority/tier-1 #regime/falling-knife #source/jeremy
