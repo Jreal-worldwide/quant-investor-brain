@@ -1,0 +1,361 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -40,
+      "summary": "The last 24h of X posts are dominated by the Dec 10 risk-off leg, with BTC back near $47K alongside equities and Fear & Greed readings around 5. Posts about crypto treasuries turning sellers (Smarter Web, Metaplanet, Ionic Digital) are spreading as fresh bearish catalysts, while a few contrarians post 'bullish despite the fear' calls.",
+      "key_narratives": [
+        "Dec 10 selloff with equities",
+        "crypto treasuries forced selling",
+        "extreme fear readings"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/treasury-selling",
+        "crowd/fear"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "The 1-6 month mood is fearful: posters debate whether the ~$41K low was the bottom or whether another flush to $25-35K comes first, and the hawkish Fed 2027 dots are framed as a liquidity headwind. Returning ETF inflows and range-trading calls give some counterweight, but most swing takes lean defensive.",
+      "key_narratives": [
+        "bottom vs another flush",
+        "hawkish Fed 2027 dots",
+        "ETF inflows returning"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/fear",
+        "narrative/liquidity"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Cycle posts lean constructive: 4-year-cycle repeats, K33 suggesting the bottom is in, Morgan Stanley's $87K 2027 median, and the 'shallower bear-market retracements' thesis come up repeatedly. Conviction is qualified, though, with several threads keeping deeper-drawdown scenarios open and the repeated cycle template posts adding noise.",
+      "key_narratives": [
+        "4-year cycle bottoming",
+        "institutional 2027 outlooks",
+        "shallower retracements"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "narrative/institutions"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -40,
+      "summary": "ETH posts over the last 24h highlight the ~$1,460 level after a rejection at $1,542, Fear & Greed at 6 and slightly negative funding, plus repeated 'strong selling pressure' forecasts. Hot-CPI positioning posts expecting downside for BTC/ETH add to the bearish tactical tone.",
+      "key_narratives": [
+        "rejection at $1,542",
+        "extreme fear",
+        "CPI downside positioning"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/macro"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "The swing narrative is bearish: ETH is framed as ~70% below its 2025 high, still in a multi-year ABC correction, and some posts float $900 as a capitulation target. Upgrade news is noted, but posters stress that a better network doesn't automatically lift the token price.",
+      "key_narratives": [
+        "multi-year ABC correction",
+        "$900 capitulation talk",
+        "upgrade not equal to price"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/capitulation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 0,
+      "summary": "The long-horizon talk is mixed: faster quantum-resistant upgrade plans and EF/Bitmine policy work read as structural positives, while others argue last-cycle returns won't come back. The ETH-specific long-term sample is thin and mostly comes from general crypto cycle posts.",
+      "key_narratives": [
+        "quantum-resistant upgrade",
+        "Glamsterdam roadmap",
+        "diminishing returns view"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/upgrade",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -30,
+      "summary": "Tactical SOL posts are bearish-leaning: a double top near $63 on low timeframes, broad 'bearish bias is back' calls after FOMC, and the Dec 10 crypto selloff. Some posts still mention a modest 24h bounce, but the fresh sample is small and mostly part of broader crypto takes.",
+      "key_narratives": [
+        "double top near $63",
+        "post-FOMC bearish bias",
+        "broad crypto selloff"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/bearish",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "Forward Industries unstaking 2.44M SOL (~28% of its stack) is the main SOL-specific swing worry, which feeds the broader 'treasuries turning sellers' narrative. A few posters set six-month targets around $110, but the overall tone stays cautious.",
+      "key_narratives": [
+        "Forward Industries unstaking",
+        "treasury selling",
+        "contrarian $110 targets"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/treasury-selling",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Structural posts are constructive, pointing to tokenized RWAs on Solana growing from $1.31B to $6.21B and Solana leading 24h DEX volume. The long-term sample is thin and mostly comes from a few adoption-focused posts.",
+      "key_narratives": [
+        "RWA growth on Solana",
+        "DEX volume leadership",
+        "adoption"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 5,
+      "summary": "HYPE is described as recovering around $63-64 but testing its earlier breakout, down ~3% at one point, with resistance at $65 and $71. Two straight days of HYPE ETF inflows and its resilience during the BTC crash give the tactical tone a slight positive tilt.",
+      "key_narratives": [
+        "testing breakout",
+        "ETF inflows",
+        "relative strength vs BTC"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/flows",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 20,
+      "summary": "Swing posts lean bullish on record fees and revenue (~$39M/week, $95.7M bought back in 30 days) and a ~$1.36B annualized buyback pace. There is a visible bear camp, though: Rasmr's short, '$30 HYPE' calls, and warnings that annualizing revenue from one record volatile week is dangerous.",
+      "key_narratives": [
+        "record revenue",
+        "buyback and burn",
+        "valuation debate / Rasmr short"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/buyback",
+        "crowd/debate"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 35,
+      "summary": "The long-term conviction is the strongest in the crypto sample: posts frame Hyperliquid as a cash-flow business growing beyond perps (HIP-3, institutional interest), with the burn steadily shrinking supply. Valuation-vs-FDV critiques are the main counterpoint.",
+      "key_narratives": [
+        "real-revenue business thesis",
+        "supply burn",
+        "platform expansion"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/fundamentals",
+        "narrative/adoption"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 10,
+      "summary": "ZEC posts focus on the 99.95% coinholder vote for quantum-resistant signatures and the Bonsai testnet, with ZEC rebounding alongside the market. One technical post warns that $760 support is weakening, with $640 downside risk.",
+      "key_narratives": [
+        "quantum-resistant vote",
+        "Bonsai testnet",
+        "$760 support risk"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/quantum",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 25,
+      "summary": "The swing narrative is that ZEC is decoupling from BTC: it finished the quantum-fear week green and posts cite positive ETF flows relative to market cap. Posters frame quantum FUD as a relative tailwind for ZEC.",
+      "key_narratives": [
+        "decoupling from BTC",
+        "ETF flows",
+        "quantum FUD as tailwind"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/decoupling",
+        "narrative/flows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 40,
+      "summary": "Long-horizon posts are confident about privacy plus post-quantum readiness as a secular thesis, citing the Winklevoss spot ZEC ETF filing and the new provably-sound private pool. The main caveat in the sample is that ZEC would still suffer if Bitcoin's security broke down.",
+      "key_narratives": [
+        "privacy + post-quantum thesis",
+        "spot ZEC ETF filing",
+        "protocol hardening"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/privacy",
+        "narrative/etf"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -20,
+      "summary": "Gold posts over the last 24h note a ~1.6% pullback from a three-week high, with the Fed hike, firm real yields and a strong dollar weighing on it ahead of and after CPI. Several posts call gold range-bound, with central-bank buying seen as a floor.",
+      "key_narratives": [
+        "Fed hike pressure",
+        "real yields / DXY",
+        "range-bound"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/macro",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -15,
+      "summary": "The swing mood is soft: gold is framed as heading for its worst year since 2013 (-16.4% YTD, three straight down months) with $1.6B of November ETF outflows. Some posts argue 'little room left to fall' as the selloff matures.",
+      "key_narratives": [
+        "worst year since 2013",
+        "ETF outflows",
+        "bottom-searching"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/flows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 30,
+      "summary": "The long-term view is consistently constructive: China adding gold for 25 straight months, central-bank demand and the WGC's 10-20% 2027 upside scenario come up repeatedly. A standard framing in the sample is 'short-term bearish, long-term bullish'.",
+      "key_narratives": [
+        "central bank buying",
+        "WGC 2027 outlook",
+        "debasement hedge"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks",
+        "narrative/macro"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": -50,
+      "summary": "The 24h equity mood is sharply risk-off, with posts tallying the Dec 10 selloff (SPY -2.9%, QQQ -3.2%, Dow -1,258) tied to the hawkish Fed outlook and AI-capex worries. Trump blaming the Fed on Truth Social and 'almost entirely red' heatmap posts amplify the panic tone.",
+      "key_narratives": [
+        "Dec 10 broad selloff",
+        "hawkish Fed",
+        "AI capex worries"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/fed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -20,
+      "summary": "Swing posts worry about 'higher for longer', with two more hikes in the 2027 dots and narrow breadth (the index propped up by megacaps while most stocks fall). Political friction between the White House, the Fed and an incoming Democratic Congress adds uncertainty.",
+      "key_narratives": [
+        "higher for longer",
+        "narrow breadth",
+        "political/Fed friction"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/fed",
+        "narrative/breadth"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 20,
+      "summary": "Long-horizon posts cite bullish 2027 strategist targets (Reuters average 8,493, Goldman 8,700, Numera 8,800) and $1T+ in Big Tech AI spending. Caveats include Goldman's 2028 earnings-math risk, KKR's caution and a few 2027 crash warnings.",
+      "key_narratives": [
+        "bullish 2027 targets",
+        "AI capex supercycle",
+        "earnings/valuation risk"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/earnings",
+        "narrative/ai"
+      ]
+    }
+  ]
+}
