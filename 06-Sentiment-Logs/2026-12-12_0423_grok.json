@@ -1,0 +1,357 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -50,
+      "summary": "Intraday X mood is fearful: BTC slipped toward ~$46.5–47K after a brief post-CPI bounce was rejected, with Fear & Greed readings of 4–5 and long liquidations cited. A minority frames it as consolidation above $46.5K, but most fresh posts call for further downside.",
+      "key_narratives": [
+        "post-CPI bounce rejected",
+        "extreme fear index",
+        "long liquidations"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/macro-fed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -55,
+      "summary": "Swing talk is dominated by capitulation roadmaps targeting $43K, $35K or even $25K, tied to Fed hikes and BTC breaking below the LTH realized price. Contrarian voices note record realized losses, returning ETF inflows and a first MSTR long after a year short as signs of a late-stage bear.",
+      "key_narratives": [
+        "capitulation targets $25-43K",
+        "LTH realized price break",
+        "Fed hikes pressure"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/capitulation",
+        "narrative/bear-market"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Cycle posts broadly argue the bear market is in its final stages, with 4-year-cycle charts pointing to 2027 as a buy year and some calling for $250K+ next cycle. Conviction is tempered by quantum-risk worries and the view that a deeper bottom may still come first.",
+      "key_narratives": [
+        "4-year cycle buy 2027",
+        "late-stage bear",
+        "quantum risk overhang"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "narrative/quantum"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -30,
+      "summary": "ETH around $1,445–1,460 is cited as outperforming BTC on the day, but posts still label the trend bearish and buying below $1,535 risky. Weekend checks show cautious, low-conviction trading inside extreme fear.",
+      "key_narratives": [
+        "relative strength vs BTC",
+        "still bearish trend",
+        "weekend caution"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/relative-strength"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -35,
+      "summary": "Swing views split between Elliott-wave calls for a final capitulation leg and contrarian 2-week RSI reset posts with targets like $2,700 in six months. Modest spot ETF inflows are noted, but the dominant tone is still that the trend is down.",
+      "key_narratives": [
+        "possible final capitulation",
+        "RSI cycle-reset contrarian",
+        "small ETF inflows"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/split",
+        "narrative/bear-market"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 10,
+      "summary": "Fast-tracking a quantum-resistant upgrade is framed as a constructive structural catalyst. High-timeframe wave counts still see an unfinished ABC correction, so long-term conviction is mild and the ETH-specific sample is moderate.",
+      "key_narratives": [
+        "quantum-resistant upgrade fast-track",
+        "HTF ABC correction"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/upgrade",
+        "narrative/quantum"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -45,
+      "summary": "SOL fell around 7% with talk of a double top and a $51.77 support test, and a suspected attack on the Solana yield protocol Hylo drew 98% bearish votes. Weekend recaps say Solana is lagging a fragile market recovery.",
+      "key_narratives": [
+        "Hylo protocol attack",
+        "~7% daily drop",
+        "lagging recovery"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/exploit"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -40,
+      "summary": "Mid-term posts stress SOL at its lowest since 2023, ~50% below the October high and ~80% below ATH, with a strongly bearish structure. A few value buyers see sub-$60 as an opportunity with $100 six-month targets, and some note that CT flips bearish exactly at lows.",
+      "key_narratives": [
+        "lowest since 2023",
+        "bearish structure",
+        "sub-$60 value calls"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/drawdown"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": -5,
+      "summary": "Long-horizon SOL talk is thin and mostly folded into general crypto cycle posts about a 2027 buy year. ETF and treasury narratives are barely mentioned, so this long reading rests on a small sample.",
+      "key_narratives": [
+        "general cycle talk",
+        "thin SOL-specific sample"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": -10,
+      "summary": "HYPE fell about 6% in 24h and daily buybacks dropped sharply as perps volume fell. Posters offset this with a $32M whale withdrawal from Kraken and the HyperLend launch, calling the price drop good for buybacks.",
+      "key_narratives": [
+        "buybacks drop with volume",
+        "whale withdrawal",
+        "ecosystem launches"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/mixed",
+        "narrative/buyback"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 20,
+      "summary": "Swing sentiment leans constructive, citing December revenue of $41M in 10 days, more than 50M HYPE burned and relative resilience while BTC fell. Some still ask how low HYPE could go in the bear market, and a few call for a return to $30.",
+      "key_narratives": [
+        "revenue and burns",
+        "resilience vs BTC",
+        "bear-market downside risk"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/constructive",
+        "narrative/revenue"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 40,
+      "summary": "Long-term conviction is high: Grayscale's 2027 outlook names Hyperliquid for cash flow, and Delphi-style threads call it a structural shift. Possible US market access is cast as untapped growth.",
+      "key_narratives": [
+        "Grayscale 2027 cash-flow pick",
+        "US market access upside",
+        "structural exchange thesis"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "narrative/cash-flow"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 30,
+      "summary": "Fresh ZEC posts celebrate the NU8 post-quantum testnet launch and Sapling deposit freeze, with a 99.9% coinholder vote. Many are copy-paste reposts, which inflate volume, but the tone is clearly positive.",
+      "key_narratives": [
+        "NU8 post-quantum testnet",
+        "coinholder vote 99.9%"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/quantum",
+        "sample/repost-heavy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 30,
+      "summary": "Mid-term talk frames Zcash as decoupling from Bitcoin and running its own cycle in the middle of a crypto winter. Forecast aggregators list ZEC among bullish altcoins, though some of that content is template-like.",
+      "key_narratives": [
+        "decoupling from BTC",
+        "privacy rotation"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bullish",
+        "narrative/privacy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 45,
+      "summary": "Grayscale's 2027 outlook leads with Zcash, citing privacy needs against AI surveillance plus post-quantum signatures. Long-term privacy and quantum-security conviction is the strongest of the crypto set in this sample.",
+      "key_narratives": [
+        "Grayscale 2027 privacy thesis",
+        "post-quantum security",
+        "AI surveillance"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/privacy",
+        "narrative/quantum"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -35,
+      "summary": "Gold fell about 3% to near $3,648 on a strong dollar, rising yields and odds of a January Fed hike, and news-sentiment gauges read bearish. Chartists note Friday's inside bar showed no further bearish confirmation, so bulls held for now.",
+      "key_narratives": [
+        "strong dollar and yields",
+        "Jan hike odds",
+        "inside-bar pause"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/bearish",
+        "narrative/macro-fed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -25,
+      "summary": "Posts highlight gold down 33–35% from January's $5,589 record on Fed hikes, a 21-month-high dollar and fund outflows, with warnings of another crash leg. Some note crowded positioning around the long thesis as the key risk.",
+      "key_narratives": [
+        "33-35% off record",
+        "Fed hikes and dollar",
+        "positioning risk"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/macro-fed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 25,
+      "summary": "Structural demand stays the bull case: PBoC buying for a 25th month, central banks adding 321t in Q3, Texas buying $500M of bullion and JPMorgan's $4,500 target for Q4 2027. The World Gold Council calls prices near fair value, so conviction is moderate rather than euphoric.",
+      "key_narratives": [
+        "central bank buying",
+        "de-dollarization",
+        "JPM $4,500 2027 target"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks",
+        "narrative/debasement"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": -35,
+      "summary": "After Thursday's ~2.9% drop to 7,046 with ~95% of stocks red, Friday was mixed, with tech steadier but indexes down for the week. Trump blaming the Fed for the selloff dominated the chatter.",
+      "key_narratives": [
+        "Thursday ~3% selloff",
+        "Trump vs Fed",
+        "mixed Friday"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/fear",
+        "narrative/macro-fed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -40,
+      "summary": "Swing posts compare the setup to 2022, with the Fed flagging two more hikes, a KBW bank index down 21% and calls for a break below the November lows. AI funding fears add to risk-off positioning.",
+      "key_narratives": [
+        "2022 analog",
+        "more Fed hikes",
+        "AI funding fears"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/rate-hikes"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": -10,
+      "summary": "Long-horizon pieces debate the probability of a bear market, while Barron's sees 2027 growth above 2% driven by AI investment. Some say it is too early to call a secular bear for equities, leaving the long mood slightly cautious.",
+      "key_narratives": [
+        "bear market probability",
+        "AI-driven 2027 growth",
+        "recession debate"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/recession",
+        "crowd/cautious"
+      ]
+    }
+  ]
+}
