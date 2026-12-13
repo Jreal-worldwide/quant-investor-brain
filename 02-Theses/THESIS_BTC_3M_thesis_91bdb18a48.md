@@ -4,49 +4,50 @@ type: thesis
 asset: BTC
 horizon: 3M
 lane: STRATEGIC
-direction: BULLISH
-conviction: 85
-version: 1
+direction: RANGE
+conviction: 65
+version: 2
 status: ACTIVE
 visibility: PRIVATE
-updated_at: '2026-12-09 13:58:17.434273+00:00'
+updated_at: '2026-12-13 17:03:06.439842+00:00'
 tags:
 - asset/btc
 - cycle/accumulation
 - horizon/midterm-1-6m
 - lane/strategic
-- stance/accumulating
-- stance/bullish
+- research/unconfirmed-bottom
+- stance/range
 - status/active
 ---
 
-# BTC [3M] — BULLISH (85% conviction | v1)
+# BTC [3M] — RANGE (65% conviction | v2)
 
-**Hub:** [[BTC]] | **Lane:** `STRATEGIC` | **Entry Ref:** `49621.0` | **Target Zone:** `Accumulation zone (10/100)`
-**Invalidation:** Structural macro liquidity breakdown or Jeremy stance override
+**Hub:** [[BTC]] | **Lane:** `STRATEGIC` | **Entry Ref:** `47598.0` | **Target Zone:** `$41K–$55K scenario range`
+**Invalidation:** UTC weekly close below $40.8K or above $55.1K
 
 ## Probabilities
-- Up: `None` | Chop: `None` | Down: `None`
+- Up: `0.31` | Chop: `0.35` | Down: `0.34`
 
 ## Key Drivers
-- Jeremy Tier-1 deep accumulation stance (10/100 -> -0.80)
-- Extreme market fear (6/100) + Grok X fear (-50)
-- Asymmetric mid-term risk/reward
+- Jeremy's accumulation view supports 6M optionality, not a confirmed 3M bottom
+- Five-session ETF flow +$571.3M (one incomplete) versus two late redemptions
+- Grok mid -35, 24h velocity +15, no divergence flag
 
 ## Catalysts Ahead
-- Fed rate decision & 2027 projections
-- US CPI release
-- ETF flow turn
+- Dec 15 PPI
+- Dec 16 retail sales
+- ETF-flow persistence
 
 ## What Changes My Mind
-Sustained euphoria (70+/100) or macro liquidity reversal
+Turn bullish sooner on weekly close above $51.1K and two consecutive positive BTC ETF-flow weeks with all funds reported; weekly close below $40.8K turns bearish.
 
 ## Neural Links
-- Tier-1 Intel: [[intel_a2470f989ad0]]
-- Casebook Analogues: None
+- Tier-1 Intel: [[intel_a2470f989ad0]] [[intel_945bbbb4a737]]
+- Casebook Analogues: [[event_f50aa9a470]] [[event_3a0caea2a1]] [[event_ff949af074]]
 
 ## Belief Revision History
-- `2026-12-09 14:58:17.434273+01:00`: `NEW` (-%) -> `BULLISH` (85%) — Jeremy Tier-1 directive: crypto is deep accumulation (10/100)
+- `2026-12-13 17:03:06.439842+00:00`: `BULLISH` (85%) -> `RANGE` (65%) — Dec 9–13: in-line Fed hike to 4.00–4.25%; BTC failed to hold $50K; 20-session ETF flows -$4.85B (one incomplete), last two sessions -$238M, Sunday Coinbase premium -5.84 bps. 85% bullish was not justified by fear alone.
+- `2026-12-09 13:58:17.434273+00:00`: `NEW` (-%) -> `BULLISH` (85%) — Jeremy Tier-1 directive: crypto is deep accumulation (10/100)
 
 ---
-Tags: #asset/btc #cycle/accumulation #horizon/midterm-1-6m #lane/strategic #stance/accumulating #stance/bullish #status/active
+Tags: #asset/btc #cycle/accumulation #horizon/midterm-1-6m #lane/strategic #research/unconfirmed-bottom #stance/range #status/active
