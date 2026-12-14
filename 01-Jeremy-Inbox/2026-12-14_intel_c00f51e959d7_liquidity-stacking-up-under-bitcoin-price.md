@@ -6,7 +6,7 @@ author: jeremy
 priority: TIER_1
 visibility: PRIVATE
 kind: chart
-stance_hint: NEUTRAL
+stance_hint: BULLISH
 assets:
 - BTC
 horizons:
@@ -14,11 +14,15 @@ horizons:
 source_url: ''
 tags:
 - asset/btc
+- cycle/accumulation
+- cycle/bottom-forming
+- flow/squeeze-setup
 - horizon/daily
 - kind/chart
 - priority/tier-1
 - regime/falling-knife
 - source/jeremy
+- tech/support-test
 market_fingerprint:
   primary_asset: BTC
   price: 47765.0
@@ -38,9 +42,12 @@ attachments:
 
 # Liquidity stacking up under bitcoin price
 
-**Priority:** `TIER_1` | **Author:** `jeremy` | **Stance Hint:** `NEUTRAL` | **Hubs:** [[BTC]]
+**Priority:** `TIER_1` | **Author:** `jeremy` | **Stance Hint:** `BULLISH` | **Hubs:** [[BTC]]
 
 Liquidity stacking up under bitcoin price
+
+## AI Read (Article / Chart Vision)
+- BTC 4h Binance Perpetual chart shows consolidation around $47,834 after sharp recovery from $40,797 low, with mixed but slightly positive candles (+0.54%).
 
 ## Market Fingerprint
 - **Asset:** `BTC` | **Price:** `47765.0` | **24h:** `-0.14%` | **30d:** `-25.52%`
@@ -51,9 +58,10 @@ Liquidity stacking up under bitcoin price
 ![[01-Jeremy-Inbox/attachments/intel_c00f51e959d7_1_btcusdt-4h-20261214-0952.png]]
 
 ## Neural Echoes (Similar Past Scenarios)
-- **87% match** · [[2026-12-14_intel_e7e0353c87be_events-to-pay-attention-to-this-week]] (2026-12-14) — _tags: regime/falling-knife; market state 97% alike_
-- **85% match** · [[2026-12-10_intel_945bbbb4a737_tighter-liquidity]] (2026-12-10) — _tags: regime/falling-knife; market state 91% alike_
-- **80% match** · [[2026-12-09_intel_a2470f989ad0_crypto-stance-deep-accumulation-10-100]] (2026-12-09) — _tags: regime/falling-knife; market state 91% alike_
+- **62% match** · [[2026-12-09_intel_a2470f989ad0_crypto-stance-deep-accumulation-10-100]] (2026-12-09) — _tags: cycle/accumulation, cycle/bottom-forming, regime/falling-knife; market state 91% alike_
+- **57% match** · [[2026-12-14_intel_e7e0353c87be_events-to-pay-attention-to-this-week]] (2026-12-14) — _tags: flow/squeeze-setup, regime/falling-knife; market state 97% alike_
+- **57% match** · [[2026-12-10_intel_945bbbb4a737_tighter-liquidity]] (2026-12-10) — _tags: cycle/bottom-forming, regime/falling-knife; concepts: around, liquidity; market state 91% alike_
+- **33% match** · [[2026-12-13_pm_3fe0a91bae_BTC_wrong-thesis]] (2026-12-13) — _tags: cycle/accumulation; concepts: btc, positive, price_
 
 ---
-Tags: #asset/btc #horizon/daily #kind/chart #priority/tier-1 #regime/falling-knife #source/jeremy
+Tags: #asset/btc #cycle/accumulation #cycle/bottom-forming #flow/squeeze-setup #horizon/daily #kind/chart #priority/tier-1 #regime/falling-knife #source/jeremy #tech/support-test
