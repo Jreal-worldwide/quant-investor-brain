@@ -17,3 +17,4 @@ BTC 3M RANGE 65%, 6M BULLISH 68%, SP500 3M BEARISH 67% all held. BTC mid sentime
 - intel_99f7f2bd9aab:78ce12974650aad4 SP500 seller surplus suggests weak demand not proof of recession
 - intel_db0cfc19dfb9:bb555741ccefc248 SP500 deleveraging supports downside but shorts can squeeze
 - intel_e3615e6b3340:b9fafd56be69ad35 Process only; exclude from signals
+- intel_5947c500b688:199e5ad1766bb069 2026-12-15 Bangkok — BTC 3M tag only; reporting preference grouped with intel_e3615e6b3340. Excluded: no market claim or chart; automated fingerprint is not independent evidence. No counterevidence to assess; conviction unchanged. Prediction IDs: none.
