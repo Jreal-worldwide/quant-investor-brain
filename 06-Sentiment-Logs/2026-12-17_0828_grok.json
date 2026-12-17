@@ -1,0 +1,334 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -45,
+      "summary": "Over the last 24h X stays in capitulation-watch mode, with BTC grinding near $43K, Fear & Greed cited at 6/100 and more spot ETF outflows. A few posts flag stocks and the dollar rallying while BTC fails to follow, which keeps the intraday tone heavy.",
+      "key_narratives": [
+        "$43K support under pressure",
+        "spot ETF outflows",
+        "extreme fear readings"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/capitulation",
+        "flows/etf-outflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -55,
+      "summary": "Swing narratives centre on a drawn-out capitulation, with Strategy forced-selling risk, 62% of supply at a loss and calls for a final leg toward $40K or lower. Bottom-watch posts comparing the setup to 2018 are common, but conviction that the low is already in is rare.",
+      "key_narratives": [
+        "Strategy/MSTR forced-selling risk",
+        "supply in loss at 11-year high",
+        "2018 bear-market analogue"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/fearful",
+        "narrative/bottom-watch"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 10,
+      "summary": "Cycle posts mostly frame 2026 as the bear year in a repeating four-year cycle, with 2027 described as the buy year. Short time below realized price and 'crypto always recovers' threads keep long-term conviction mildly constructive.",
+      "key_narratives": [
+        "four-year cycle: 2027 buy year",
+        "realized price comparisons",
+        "resilience after past crises"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -35,
+      "summary": "ETH talk in the last 24h is bearish, with price around $1,375 to $1,400, a strong dollar, Fed hike bets and a Tornado Cash exit warning weighing on mood. Some posts argue the 1.5M ETH staking exit queue is not pure panic selling, which softens the tone a little.",
+      "key_narratives": [
+        "ETH below $1,400",
+        "Tornado Cash exit warning",
+        "staking exit queue debate"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/macro-pressure"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -50,
+      "summary": "The swing view is dominated by 11 straight weeks of spot ETF outflows and weekly charts targeting $1,200 to $1,000. Upgrade news (Glamsterdam, Hegotá scope) gets mentioned but does little to change the bearish positioning talk.",
+      "key_narratives": [
+        "11 weeks of ETF outflows",
+        "weekly downside targets",
+        "upgrade roadmap"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "flows/etf-outflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 0,
+      "summary": "Long-term ETH talk is thin and mostly comes from general crypto-cycle posts rather than ETH-specific theses. Roadmap items such as quantum-resistance plans and staking changes balance the bear-market framing, leaving a neutral read.",
+      "key_narratives": [
+        "protocol roadmap",
+        "general cycle framing"
+      ],
+      "tags": [
+        "horizon/long",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -40,
+      "summary": "SOL posts in the last 24h describe a sharp breakdown toward support around $53 to $56, moving with the wider crypto sell-off. Brief bounce talk from oversold levels does not shift the mostly defensive tone.",
+      "key_narratives": [
+        "breakdown toward major support",
+        "oversold bounce attempts"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/breakdown"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -45,
+      "summary": "The swing mood follows the broader crypto bear market, with BTC and ETH ETF outflows and Binance's EU market exits cited as headwinds. SOL ETF distributions get mentioned but are not treated as a meaningful flow catalyst.",
+      "key_narratives": [
+        "crypto-wide ETF outflows",
+        "Binance EU exit",
+        "SOL ETF products"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": -5,
+      "summary": "The SOL-specific long-term sample is thin and mostly news-bot or forecast-template content. Cycle optimism shows up only through general crypto posts, so the long-horizon read stays close to neutral with a slight negative tilt.",
+      "key_narratives": [
+        "general crypto cycle talk"
+      ],
+      "tags": [
+        "horizon/long",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 30,
+      "summary": "X highlights HYPE holding up while BTC bleeds, with a 24h swing from $65 to about $60 and a recovery near $67. Volume spikes on Hyperliquid and on tradeXYZ add to the upbeat intraday tone.",
+      "key_narratives": [
+        "relative strength vs BTC",
+        "intraday recovery to ~$67",
+        "volume surge"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/relative-strength"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 30,
+      "summary": "Swing narratives focus on ongoing buybacks and burns of about $2M a day and rising platform volume, framed as fundamentals that set HYPE apart from the rest of the market. Positioning talk is constructive but not euphoric.",
+      "key_narratives": [
+        "daily buyback and burn",
+        "rising exchange volume"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/buyback"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 30,
+      "summary": "Long-term HYPE posts lean on revenue-driven buybacks and Hyperliquid's growing share of on-chain trading as a structural thesis. The sample is modest but consistently positive.",
+      "key_narratives": [
+        "revenue-backed tokenomics",
+        "on-chain perp market share"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": -10,
+      "summary": "ZEC's last 24h are dominated by the NU8 mainnet upgrade adding quantum-resistant transparent addresses, which news bots score as mostly bullish. Caveats that shielded payments still face quantum risk, plus spillover from the Tornado Cash warning, temper the mood.",
+      "key_narratives": [
+        "NU8 quantum-resistant upgrade live",
+        "shielded quantum-risk caveat",
+        "privacy regulatory pressure"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/quantum"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": -5,
+      "summary": "The swing view balances the recent steep slide around $630 with ETF outflows against an upgrade path (NU8 now, Ironwood in January 2027). The crowd looks split rather than capitulating.",
+      "key_narratives": [
+        "post-slide consolidation",
+        "Ironwood upgrade Jan 2027"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 30,
+      "summary": "The long-term ZEC thesis on X centres on privacy plus post-quantum security as a structural edge, strengthened by NU8 going live. The ZEC-specific long-horizon sample is moderate in size but leans constructive.",
+      "key_narratives": [
+        "privacy plus post-quantum security",
+        "upgrade roadmap"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/privacy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -35,
+      "summary": "Gold posts in the last 24h report a two-week low as the dollar rallies and Fed hike expectations build, during a central-bank 'super week'. A heavily shared UBS warning about central-bank selling adds to the bearish intraday tone.",
+      "key_narratives": [
+        "two-week low on dollar strength",
+        "Fed hike expectations",
+        "UBS warning on CB selling"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/macro-pressure"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "The swing debate is whether central-bank demand is fading, with Australia and Kazakhstan selling about 50t and gold roughly 35% below its January peak. Some posters warn against bottom-calling while DXY is strong.",
+      "key_narratives": [
+        "central-bank selling",
+        "drawdown from January peak",
+        "strong DXY"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Long-term posts still point to structural buyers such as China's 25 straight months of purchases, Poland's additions and the debasement thesis. Worries about a slowdown in central-bank buying keep conviction only mildly positive.",
+      "key_narratives": [
+        "China and Poland accumulation",
+        "debasement thesis",
+        "CB demand slowdown risk"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": 15,
+      "summary": "The last 24h on X are about a rebound led by chips and AI, with the S&P up about 1.2% and the Nasdaq up about 1.5% after the Dow erased its 2026 gains. Some posters call a temporary bottom, while a record losing streak in bank stocks is flagged as a warning.",
+      "key_narratives": [
+        "chip/AI rebound",
+        "temporary bottom calls",
+        "bank stocks in bear market"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/rebound"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -25,
+      "summary": "Swing narratives stay cautious after the worst start to December since 2018 (about -5%), with Fed hike angst and AI-valuation worries. Posts calling it a normal yearly pullback push back but are in the minority.",
+      "key_narratives": [
+        "worst December start since 2018",
+        "Fed angst",
+        "AI valuation risk"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 10,
+      "summary": "Long-term posts cite strategists' 2027 targets that still imply double-digit gains (some up to 21%), alongside warnings that the market could fall 20% if AI profits disappoint. The balance is mildly constructive.",
+      "key_narratives": [
+        "2027 strategist targets",
+        "AI profit expectations risk"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/earnings"
+      ]
+    }
+  ]
+}
