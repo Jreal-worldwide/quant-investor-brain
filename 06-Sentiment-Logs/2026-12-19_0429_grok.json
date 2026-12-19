@@ -1,0 +1,380 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -15,
+      "summary": "Short-term X sentiment on Bitcoin is cautiously bearish despite a 4%–5% rebound toward $46K–$47K and resilience following Japan's BoJ rate hike to 1.50%. Traders remain skeptical of the move, calling Thursday's squeeze mechanical short covering ($462M in liquidations) while highlighting failed follow-through above $46K, JPMorgan's warning on quantum-driven bearish positioning, and VanEck's view that whale buying is mostly address migration.",
+      "key_narratives": [
+        "Rebound toward $46K–$47K viewed as liquidation-driven short covering",
+        "Resilience after BoJ rate hike to 1.50%",
+        "JPMorgan quantum-fear bearish positioning and VanEck whale-migration caution"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/short-squeeze",
+        "narrative/quantum",
+        "macro/boj"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -35,
+      "summary": "Mid-term X sentiment stays decisively bearish as Bitcoin sits 24% below its 30-day level with US spot ETFs bleeding $1.15B over six days and Hyperliquid whales net short for 86 straight days. While traders still debate whether $40.8K marked the low or another leg toward $36K looms, a growing contrarian camp argues selling pressure is nearing exhaustion.",
+      "key_narratives": [
+        "US spot BTC ETFs shed $1.15B over six days",
+        "Hyperliquid BTC whales net short for 86 consecutive days",
+        "Bottom debate between $40.8K exhaustion and $36K downside risk"
+      ],
+      "tags": [
+        "horizon/mid",
+        "flows/etf-outflows",
+        "crowd/bearish",
+        "narrative/capitulation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 25,
+      "summary": "Long-term X sentiment is constructively positive, with cycle analysts framing 2026 as the bear-market trough ahead of 2027 accumulation and the 2028 halving bull phase. High-engagement posts highlight this as a rare four-year accumulation window with a higher cycle floor than 2022, though debate continues over whether institutional maturation is compressing traditional cycles.",
+      "key_narratives": [
+        "4-year cycle roadmap: 2026 bear trough, 2027 accumulation, 2028 halving",
+        "Rare once-every-four-years accumulation window with higher floor than 2022",
+        "Debate over cycle compression vs institutional supercycle"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "narrative/accumulation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": 20,
+      "summary": "Short-term X sentiment on Ethereum turned moderately bullish after an 8%–10% rebound above $1,460–$1,500 outpaced Bitcoin heading into the weekend, backed by $49M in spot ETH ETF inflows. Sentiment also welcomed developers streamlining the Hegotá upgrade for post-quantum security, though cautious traders warn the bounce stems partly from short liquidations below $1,610 resistance.",
+      "key_narratives": [
+        "8%–10% rebound above $1,460–$1,500 outperforming BTC",
+        "$49M net inflows into spot ETH ETFs",
+        "Hegotá upgrade streamlined to prioritize post-quantum security"
+      ],
+      "tags": [
+        "horizon/24h",
+        "flows/etf-inflows",
+        "narrative/upgrade",
+        "narrative/relative-strength"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -25,
+      "summary": "Mid-term X sentiment remains bearish as Ethereum still trades deep below its 200-week moving average and prior $2,802 breakdown zone despite the latest relief bounce. Constructive catalysts like Q1 2027 PQAI account launches and Circle's push for institutional-grade post-quantum standards soften the gloom, but traders want sustained reclamation of broken resistance before calling a trend reversal.",
+      "key_narratives": [
+        "Trading deep below 200-week MA after breakdown from $2,802",
+        "Q1 2027 Espresso PQAI accounts and institutional ML-DSA-65 quantum push",
+        "Skepticism on trend reversal until major broken supports are reclaimed"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/quantum",
+        "technical/breakdown"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Long-term X sentiment on Ethereum is mildly constructive, though the ETH-specific 6–18 month sample is thinner than Bitcoin's. Posts that look into 2027–2028 point to deep-discount accumulation (~71% off peak), L1 scaling gains, and institutional-compliant post-quantum security upgrades as durable thesis pillars.",
+      "key_narratives": [
+        "Deep-cycle discount (~71% below peak) viewed as long-term accumulation",
+        "2027 L1 scaling improvements and institutional quantum-readiness",
+        "Thinner ETH-specific long-term discussion sample"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "narrative/quantum",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -35,
+      "summary": "Short-term X sentiment on Solana is firmly bearish as SOL hovers near $58 in a weak daily structure after sliding from the $125 region. Sentiment took an extra hit from news that major Solana treasury firm Forward Industries posted a $548M FY2026 net loss and Sol Strategy sold tokens, even though loan refinancing eased immediate forced-liquidation fears.",
+      "key_narratives": [
+        "Bearish daily chart structure hovering near $58 after slide from $125",
+        "Forward Industries $548M FY2026 net loss and Sol Strategy token sales",
+        "Margin loan refinancing reduces immediate forced-selling risk"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/treasury-stress",
+        "technical/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "Mid-term X sentiment stays bearish as commentators weigh Solana's 55% YTD slide and bearish technical breakdown against mixed fundamental catalysts. Traders highlight the stark divergence between expanding tokenized RWA activity ($5B+) and weak token price, while debating a proposed doubling of disinflation that would cut issuance but trim staking yields.",
+      "key_narratives": [
+        "Price down 55% YTD despite $5B+ in tokenized RWA expansion",
+        "Proposal to double disinflation (15% to 30%) cutting issuance and staking rewards",
+        "Quantum roadmap shifted to Feb 2027 amid persistent bearish chart control"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/tokenomics",
+        "narrative/rwa",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": 5,
+      "summary": "Long-term X sentiment on Solana is near neutral with a slight positive tilt, though the SOL-specific 6–18 month sample is thinner. Bulls cite deep-cycle value at ~81% off peak and $5B+ in tokenized RWAs heading into 2027, while skeptics question developer retention and memecoin dominance against rival chains.",
+      "key_narratives": [
+        "Deep-cycle discount (~81% off peak) and RWA ecosystem growth into 2027",
+        "Competitive concerns over developer migration and rival launchpads",
+        "Thinner SOL-specific long-term discussion sample"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/rwa",
+        "narrative/competition",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 55,
+      "summary": "Short-term X sentiment on Hyperliquid is strongly bullish as HYPE climbed nearly 5% against a softer crypto tape and set up a higher-highs technical structure eyeing a $67 breakout toward $72–$75. Traders are energized by Grayscale calling HYPE's valuation attractive after its selloff alongside real-time tracking of Assistance Fund buybacks ($3.20B held) and spot ETF inflows.",
+      "key_narratives": [
+        "HYPE up ~5% against weak crypto peers with $67 breakout setup",
+        "Grayscale calls valuation attractive post-selloff",
+        "Assistance Fund buybacks ($3.20B held) and spot ETF inflows"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/buybacks",
+        "narrative/relative-strength",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 60,
+      "summary": "Mid-term X sentiment is decisively bullish, with analysts framing the next two months of broader crypto chop as a prime accumulation window for HYPE. Posts repeatedly emphasize Hyperliquid's five consecutive months of revenue growth, $92.5M in 30-day buybacks (dwarfing all peers), 51% on-chain perpetuals market share, and 45.9% staked supply.",
+      "key_narratives": [
+        "5 straight months of revenue growth ($92.5M 30-day buybacks, #1 in crypto)",
+        "51% on-chain perpetuals market share and 45.9% supply staked",
+        "Next two months framed as prime accumulation window"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/revenue",
+        "narrative/buybacks",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 65,
+      "summary": "Long-term X sentiment on Hyperliquid is strongly bullish, anchored by Grayscale's projection of roughly $1.5B in 2027 revenue and $725.8M in trailing 12-month protocol fees. Holders describe HYPE as one of the few multi-year conviction plays in crypto, citing real on-chain order-book adoption and permanent fee-burn mechanics over speculative narratives.",
+      "key_narratives": [
+        "Grayscale projects ~$1.5B Hyperliquid revenue in 2027",
+        "$725.8M 12-month revenue and $1.55B all-time buybacks",
+        "High multi-year conviction in real cash-flow and fee-burn model"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/revenue",
+        "narrative/institutional",
+        "crowd/conviction"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": -20,
+      "summary": "Short-term X sentiment on Zcash leans bearish as ZEC drifts below $650 toward critical $590 support and draws criticism that its newly activated NU8 post-quantum upgrade only covers transparent addresses, not shielded privacy pools. While supporters cheer NU8 as a historic milestone and note Grayscale's $1M commitment, skeptical traders highlight minimal initial migration and persistent technical downside momentum.",
+      "key_narratives": [
+        "NU8 post-quantum upgrade live but limited to transparent addresses",
+        "Price slipping below $650 and testing critical $590 support",
+        "Grayscale $1M ecosystem commitment offsets some backlash"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/quantum",
+        "narrative/privacy",
+        "technical/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 5,
+      "summary": "Mid-term X sentiment is mixed and near neutral, balancing Zcash's steep pullback from its $1,600+ peak against concrete Q1 2027 roadmap catalysts. Bears want proof that privacy and quantum resistance can coexist without user friction, while bulls point to the upcoming Ironwood shielded post-quantum pool and $1B AUM in the first spot ZEC ETF as stabilizing drivers.",
+      "key_narratives": [
+        "Phased post-quantum rollout targeting shielded addresses in Q1 2027",
+        "Debate over privacy-UX friction vs Ironwood upgrade timeline",
+        "First spot ZEC ETF at $1B AUM amid drawdown from $1,600+ top"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/quantum",
+        "flows/etf",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 30,
+      "summary": "Long-term X sentiment on Zcash is moderately bullish, though the ZEC-specific 6–18 month sample is modest. Institutional and community posts highlight Zcash's first-mover lead in post-quantum cryptography, $1B in spot ETF assets, and Grayscale's backing as key pillars for durable privacy-coin adoption.",
+      "key_narratives": [
+        "First-mover lead in post-quantum security ahead of Bitcoin",
+        "$1B spot ZEC ETF AUM and Grayscale institutional backing",
+        "Modest ZEC-specific long-term discussion sample"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/quantum",
+        "narrative/institutional",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -40,
+      "summary": "Short-term X sentiment on gold is firmly bearish as XAUUSD slides toward $3,650 for a second straight weekly decline amid hawkish Fed expectations, ECB and BoJ rate hikes, and US dollar strength. Sentiment took another hit from breaking news that Australia's central bank sold 36 tonnes (45% of its reserves), prompting bearish traders to eye lower support levels down to $3,200.",
+      "key_narratives": [
+        "XAUUSD down ~2% this week near $3,650 on hawkish Fed, ECB, and BoJ",
+        "Reserve Bank of Australia sold 36 tonnes (45% of reserves)",
+        "Strong USD and real yields drive bearish targets toward $3,200"
+      ],
+      "tags": [
+        "horizon/24h",
+        "macro/central-banks",
+        "macro/dxy",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -5,
+      "summary": "Mid-term X sentiment is near neutral as traders acknowledge that hawkish Fed policy, elevated real yields, and a firm dollar are likely to keep gold choppy in a $3,500–$3,800 range into Q1 2027. At the same time, institutional notes from JPMorgan and Heraeus argue the bull market is consolidating rather than over, projecting a gradual climb back toward $4,000 by mid-2027.",
+      "key_narratives": [
+        "Choppy $3,500–$3,800 Q1 2027 range expected while Fed stays tight",
+        "JPMorgan targets $4,000/oz by mid-2027 after consolidation",
+        "Central bank buying and stable ETF holdings seen building a floor"
+      ],
+      "tags": [
+        "horizon/mid",
+        "macro/fed",
+        "narrative/consolidation",
+        "crowd/neutral"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 55,
+      "summary": "Long-term X sentiment on gold is strongly bullish, backed by institutional 2027 targets of $4,500 from JPMorgan, $4,800 from ANZ, and $5,000 from UBS and State Street. Macro commentators reinforce the secular thesis with warnings from Ray Dalio on sovereign debt monetization and data showing foreign central bank US Treasury holdings at their lowest level since 2010.",
+      "key_narratives": [
+        "Major bank late-2027 targets: JPM $4,500, ANZ $4,800, UBS/State Street $5,000",
+        "Ray Dalio sovereign debt monetization and debasement thesis",
+        "Foreign central bank US Treasury holdings at Fed lowest since 2010 ($2.52T)"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/debasement",
+        "macro/central-banks",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": 35,
+      "summary": "Short-term X sentiment on the S&P 500 is moderately bullish after the index extended its rally to a third straight 1%+ gain, closing at 7,301.33 (+3.3% on the week) into record $7.6T triple witching. Enthusiasm over technical breakouts and surging cyber and AI stocks is tempered by Micron's 8% outlook-driven slide and widely shared warnings that options-dealer positioning keeps swing volatility risk at its highest since 2010.",
+      "key_narratives": [
+        "Three straight 1%+ gains closing at 7,301.33 (+3.3% weekly) into $7.6T triple witching",
+        "Cyber and AI stocks lead rebound while Micron drops 8% on outlook",
+        "Options-dealer positioning signals highest swing volatility risk since 2010"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/rally",
+        "narrative/volatility",
+        "sector/ai-tech"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": 20,
+      "summary": "Mid-term X sentiment is cautiously bullish as the three-session surge improved technical structure and sparked bottom-calling alongside historical studies showing cooling bond volatility favors forward S&P 500 gains. Still, optimism is checked by Goldman Sachs' view that Fed rate cuts are unlikely before spring 2027 and lingering investor sensitivity to AI capex demand.",
+      "key_narratives": [
+        "Technical recovery and cooling bond volatility favor forward returns",
+        "Goldman Sachs sees Fed rate cuts unlikely before spring 2027",
+        "Ongoing debate over AI capex durability and macro uncertainty"
+      ],
+      "tags": [
+        "horizon/mid",
+        "macro/fed",
+        "narrative/technical-recovery",
+        "crowd/cautious-bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 30,
+      "summary": "Long-term X sentiment on the S&P 500 is moderately bullish, centered on Wall Street's 2027 consensus target near 8,169 (~17.5% upside) and historical data showing strong 12-month equity gains following U.S. midterm elections. Commentators remain measured rather than euphoric, debating how achievable those forecasts are if AI spending cools or monetary policy stays restrictive into 2027.",
+      "key_narratives": [
+        "Wall Street 2027 S&P 500 consensus target near 8,169 (+17.5%)",
+        "Historical post-midterm-election tailwind (+15% average 12-month return)",
+        "Measured debate over AI spending slowdown and 2027 policy risk"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/earnings-outlook",
+        "macro/midterms",
+        "crowd/bullish"
+      ]
+    }
+  ]
+}
