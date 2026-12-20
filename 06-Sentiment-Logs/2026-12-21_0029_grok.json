@@ -1,0 +1,381 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -25,
+      "summary": "Bitcoin is consolidating around $46.3K–$47.0K after Saturday's ~$313M short squeeze stalled below $47.5K, leaving 24h X mood cautious ahead of Christmas-week US inflation data, a $12B options expiry, and thin liquidity. Extreme Fear at 13, headlines on the worst 30-day realized losses since 2011 (1.49M BTC), and intense focus on $45,200 support keep near-term traders defensive.",
+      "key_narratives": [
+        "Momentum stalls near $47K after $313M short squeeze",
+        "Christmas-week risks: US inflation, $12B options expiry, thin liquidity",
+        "Critical $45,200 support watched amid Extreme Fear (13) and heavy realized losses"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/extreme-fear",
+        "narrative/options-expiry",
+        "narrative/short-squeeze"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -42,
+      "summary": "Mid-term X sentiment remains heavily pressured by ~$902M in weekly spot BTC ETF outflows ($7.55B YTD) despite a modest $18.6M Friday inflow into BlackRock's IBIT ending a six-day outflow streak. Traders are locked in a bearish-leaning debate over whether $40.8K marked a durable bottom or if 2027 brings a deeper leg toward $30K or even Mike McGlone's $10K bear scenario.",
+      "key_narratives": [
+        "Weekly spot BTC ETF outflows of ~$902M ($7.55B YTD) outweigh small Friday IBIT inflow",
+        "Active 2027 battle between $30K breakdown risk and $100K recovery",
+        "BTC ~63% below $126K ATH with Extreme Fear and fragile institutional flows"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/fear",
+        "narrative/etf-outflows",
+        "narrative/capitulation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Long-horizon X discussion leans modestly constructive as cycle analysts point to BTC trading below Realized Price, Hash Ribbons miner capitulation, and a 14-month, ~66% drawdown as classic late-bear accumulation signals ahead of the 2028 halving. Secular conviction is still tempered by prominent macro bears warning that a 2027 equity downturn could prolong crypto's bear market.",
+      "key_narratives": [
+        "4-year cycle models frame 2027 as an accumulation and turnaround window before 2028 halving",
+        "Hash Ribbons miner capitulation and sub-Realized-Price trading cited as historical bottom zones",
+        "Macro bear warnings (McGlone $10K, prolonged 2027 drawdown) cap long-term euphoria"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/4-year-cycle",
+        "narrative/accumulation",
+        "crowd/contrarian"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": 5,
+      "summary": "Ethereum's 24h X mood is slightly constructive to neutral as ETH holds near $1,543–$1,563 following a ~5%–7% weekly rebound and $43M in Friday spot ETH ETF inflows that broke an 11-week outflow streak. Short-term enthusiasm is capped by intraday consolidation alongside BTC, Extreme Fear at 13, and minor negative headlines around Gala's Ethereum bridge and DeFi exploits.",
+      "key_narratives": [
+        "Spot ETH ETFs drew $43M on Dec 18, ending an 11-week outflow streak",
+        "Relative short-term strength near $1,550 after Saturday's crypto short squeeze",
+        "Minor drag from Gala bridge exploit and DeFi hacks alongside Extreme Fear"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/etf-inflows",
+        "narrative/relief-bounce",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -25,
+      "summary": "Mid-term ETH sentiment remains cautious-to-bearish as price trades roughly 52% lower YTD and sits below its broken $1,610 Fibonacci support, with widely shared technical analyses still projecting a lower low into the $664–$1,067 range. Fresh ETF inflows and the Glamsterdam testnet milestone on Hoodi provide partial relief, but traders view institutional demand as still fragile.",
+      "key_narratives": [
+        "Broken technical structure below $1,610 with analysts still eyeing a lower low ($664–$1,067)",
+        "Spot ETF flow reversal ($43M) and Glamsterdam on Hoodi offer selective fundamental support",
+        "ETH down ~52% YTD amid broader 2026 crypto bear-market fatigue"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/technical-breakdown",
+        "narrative/etf-rotation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 12,
+      "summary": "The ETH-specific 6–18 month sample is thinner than Bitcoin's, but posts addressing the multi-year horizon remain mildly constructive around the 2027 upgrade roadmap (Glamsterdam, Foundation quantum-defense work), tokenization growth, and potential institutional rotation. Long-term $8K–$12K cycle targets still circulate, though heavily conditioned on surviving further near-term bear-market pain.",
+      "key_narratives": [
+        "2027 upgrade roadmap (Glamsterdam live on Hoodi) and Foundation quantum-defense focus",
+        "Long-term cycle targets ($8K–$12K) contingent on forming a deeper macro bottom first",
+        "Thin ETH-specific long-horizon chatter folded into broader 2027 crypto recovery debate"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/upgrades",
+        "narrative/tokenization",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": 4,
+      "summary": "Solana's 24h X mood is mildly positive to neutral after SOL rebounded off the ~$52 demand zone back above $60 and its 20-day moving average, outperforming BTC on the weekend bounce. Gains are tempered by overhead resistance below the broken $69.29 Fibonacci level and bearish digest mentions of quantum-resistance signature overhead.",
+      "key_narratives": [
+        "SOL holds ~$60 after rebounding off $52 demand zone and reclaiming 20-day MA",
+        "Overhead resistance below $69.29 keeps traders cautious on follow-through",
+        "Short-term mentions of quantum-resistance DoS/signature size trade-offs"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/relief-bounce",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -40,
+      "summary": "Mid-term sentiment on Solana is distinctly bearish, weighed down by Forward Industries' $548M loss sparking skepticism over SOL digital-asset treasuries (DATs), ongoing ETF outflows, and treasury selling. Down ~54% YTD after breaking down from ~$125, SOL's relief bounces are largely treated with caution despite BlackRock not ruling out a future SOL ETF.",
+      "key_narratives": [
+        "Forward Industries $548M loss casts doubt on SOL DAT viability",
+        "ETF outflows and treasury sales cap rallies after ~54% YTD drawdown",
+        "BlackRock not ruling out a SOL ETF provides only modest sentiment offset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "narrative/treasury-stress",
+        "narrative/etf-outflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": -10,
+      "summary": "The SOL-specific 6–18 month sample is thinner, leaning slightly negative as steep 2026 underperformance (-54% YTD) and DAT blowups overshadow longer-term ecosystem optimism. Constructive mentions center on Solana's planned Feb 2027 post-quantum security/finality upgrade and broader 2027 crypto cycle recovery hopes, balanced by technical concerns over quantum signature bloat.",
+      "key_narratives": [
+        "Feb 2027 post-quantum upgrade targeting asset security and finality",
+        "Concerns over quantum-resistant signature overhead versus Ed25519",
+        "Thin SOL-specific long-term sample weighed down by 2026 drawdown and DAT skepticism"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/post-quantum",
+        "narrative/cycle",
+        "crowd/skeptical"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 28,
+      "summary": "Hyperliquid's 24h X mood is constructive as HYPE holds ~$65.75–$66.50 on continued $1M+ weekend daily revenue ($2.29M Saturday burn) and six wallets staking 1.93M HYPE (~$128M) to Bitwise's validator. Near-term enthusiasm is partially moderated by news that Hyperliquid restricted frontend access for KuCoin-linked wallets under EU sanctions and whales remaining net short despite gradually adding longs.",
+      "key_narratives": [
+        "Weekend daily revenue above $1M ($2.29M Saturday buyback/burn) and $128M Bitwise validator stake",
+        "Frontend access restricted for KuCoin-linked wallets following EU sanctions",
+        "Whales remain net short on Hyperliquid but positioning is gradually shifting more bullish"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/buybacks",
+        "narrative/sanctions-compliance",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 62,
+      "summary": "Mid-term sentiment on HYPE is strongly bullish, anchored by $77.9M in fees over 18 days surpassing August 2025 bull-peak records, $1.56B–$1.63B in cumulative buybacks burning 5.23% of supply, and +161% 2026 YTD outperformance against steep losses in BTC, ETH, and SOL. Grayscale's valuation call highlighting 12x–27x earnings and potential $1.5B 2027 revenue further fuels accumulation conviction, with EU compliance friction as a minor caveat.",
+      "key_narratives": [
+        "$77.9M fees in 18 days beats Aug 2025 bull peak; 99% revenue fuels buyback-and-burn flywheel",
+        "Massive 2026 YTD outperformance (+161%) versus BTC (-47%), ETH (-52%), and SOL (-54%)",
+        "Grayscale highlights earnings strength at 12x–27x multiples and up to $1.5B 2027 revenue"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bullish",
+        "narrative/protocol-revenue",
+        "narrative/buybacks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 58,
+      "summary": "Long-term X sentiment is firmly bullish around Grayscale's thesis that regulated U.S. institutions will trade Hyperliquid perpetuals and tokenized stocks in 2027, alongside anticipation of Season 3 scaling daily revenue sharply higher. While the 6–18 month sample is concentrated around revenue-flywheel and Grayscale narratives, secular conviction remains the strongest among tracked crypto assets.",
+      "key_narratives": [
+        "Grayscale thesis: regulated U.S. institutions trading Hyperliquid perps and tokenized stocks in 2027",
+        "Structural supply reduction via 99% revenue buyback-and-burn and S3 growth expectations",
+        "Regulatory/sanctions compliance noted as a manageable background risk"
+      ],
+      "tags": [
+        "horizon/long",
+        "crowd/bullish",
+        "narrative/institutional-adoption",
+        "narrative/tokenized-stocks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 12,
+      "summary": "Zcash's 24h X mood is mildly positive but sharply contested as ZEC tests ~$685 resistance following NU8 mainnet activation of Bonsai post-quantum signatures and Tyler Winklevoss's praise. Short-term upside enthusiasm is checked by $8.34M in net short whale exposure on Hyperliquid, BTC bulls pressing short-side FUD, and criticism that actual on-chain shielded/post-quantum migration remains limited.",
+      "key_narratives": [
+        "NU8 mainnet activation of Bonsai post-quantum signatures and Winklevoss endorsement",
+        "ZEC testing $685 resistance amid $8.34M net short whale positioning on Hyperliquid",
+        "Skepticism over low shielded usage (~950 private tx/day vs Monero's ~30K)"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/post-quantum",
+        "crowd/divided",
+        "narrative/whale-shorts"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": -8,
+      "summary": "Mid-term sentiment on ZEC is slightly negative to mixed: while a fresh $1.58M ETF inflow and NU8 delivery sparked a rebound, Grayscale's ZCSH bled $16.0M across seven straight sessions (Dec 8–16) and ZEC remains down ~27% on the month. Bearish whale positioning on Hyperliquid and unfavorable privacy-usage comparisons to Monero keep swing traders cautious on sustainability.",
+      "key_narratives": [
+        "Grayscale ZCSH bled $16.0M over 7 sessions before a modest $1.58M inflow return",
+        "Still down ~27% on the month with $8.34M net whale shorts on Hyperliquid",
+        "Debate over ZEC's liquidity advantage versus Monero's higher private transaction share"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/etf-outflows",
+        "narrative/privacy-debate"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 28,
+      "summary": "Long-horizon ZEC sentiment is constructively niche-bullish around the combination of a 21M supply cap, privacy utility, and first-mover post-quantum readiness after NU8, reinforced by the Winklevoss twins' $58.9M backing. The 6–18 month sample is thinner than BTC's and remains tempered by slow real-world shielded adoption and past regulatory scars.",
+      "key_narratives": [
+        "Secular thesis combining 21M scarcity, privacy, and post-quantum first-mover advantage",
+        "High-profile Winklevoss backing ($58.9M) contrasted with historical exchange-delisting risks",
+        "Thinner long-term sample watching whether NU8 drives real shielded migration"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/post-quantum",
+        "narrative/privacy",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -28,
+      "summary": "Gold's 24h X mood is bearish after XAUUSD closed Friday around $3,657 for a second straight weekly loss (-1.8%), pressured by an eight-week USD rally (DXY 106.44), hot core PPI, Fed rate-hike jitters, and Australia's 36-tonne central-bank sale. The 24h tactical sample is somewhat thin, with active traders favoring shorting rebounds below $3,750–$3,800 until structure shifts.",
+      "key_narratives": [
+        "Second consecutive weekly loss (~$3,657) on 8-week USD rally (DXY 106.44) and hot core PPI",
+        "Australia central bank 36-tonne gold sale adds near-term supply overhang",
+        "Thin 24h tactical sample favors fading rebounds below $3,750–$3,800"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/bearish",
+        "narrative/strong-dollar",
+        "narrative/fed-rates"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -22,
+      "summary": "Mid-term sentiment on gold leans cautiously bearish as price sits ~35% below its ~$5,600 peak earlier in 2026, with analysts warning of a potential deeper pullback into $3,000–$3,500 before a sustained 2027 recovery. Skeptics argue gold is behaving like a high-beta risk asset rather than a safe haven, and Robin Brooks cautions that central-bank buying is mostly China dip-buying while Turkey and Australia sell.",
+      "key_narratives": [
+        "Down ~35% from ~$5,600 highs with traders eyeing $3,000–$3,500 washout risk",
+        "Skepticism over safe-haven status as gold trades like a high-beta risk asset",
+        "Debate over central-bank demand breadth as China buys dips while Australia and Turkey sell"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/central-banks",
+        "narrative/drawdown"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 18,
+      "summary": "Long-horizon gold mood remains modestly constructive despite the steep 2026 drawdown, anchored by structural reserve-diversification themes, debasement hedging, and news of Croatia resuming gold purchases after 25 years. Even cautious commentators still frame 2027 as a potential base-building and recovery leg once USD strength and real-yield headwinds ease.",
+      "key_narratives": [
+        "Structural central-bank reserve diversification highlighted by Croatia resuming purchases after 25 years",
+        "Long-term debasement and geopolitical hedge thesis intact despite 2026 correction",
+        "Expectations for a renewed leg higher into 2027 after nearer-term consolidation"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks",
+        "narrative/debasement",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": 32,
+      "summary": "Short-term S&P 500 X sentiment is energized after Wall Street closed Friday at 7,301 (+1.46%, +3.3% on the week) with all 11 sectors green in its strongest three-day rally since April 2025, prompting calls for a Christmas-week test of 7,400. Enthusiasm is partly tempered by lingering CNN Fear & Greed at 40 (Fear), upcoming inflation data, and holiday-week thin liquidity.",
+      "key_narratives": [
+        "S&P 500 surges to 7,301 (+3.3% weekly) in biggest 3-day rally since April 2025 with all 11 sectors up",
+        "Short-term bulls eye a Christmas-week test of 7,400 as VIX fear fades",
+        "Caution over upcoming inflation prints and thin holiday liquidity keeps Fear & Greed at 40"
+      ],
+      "tags": [
+        "horizon/24h",
+        "crowd/bullish",
+        "narrative/santa-rally",
+        "narrative/inflation-risk"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": 5,
+      "summary": "Mid-term equity sentiment is finely balanced between contrarian buy signals—such as BofA's Global Breadth Rule hitting its buy zone and calls for peak pessimism after two rate hikes pushed 40% of stocks into bear territory—and lingering doubts over rally durability. Cautious voices stress narrow mega-cap leadership (equal-weight +1.4% vs cap-weight +3.3%) and an unresolved $4.5T debate over whether AI capex will pay off.",
+      "key_narratives": [
+        "BofA Global Breadth Rule buy signal and peak-pessimism calls support a contrarian bounce",
+        "Rate-hike whiplash left 40% of stocks in bear territory and equal-weight lagging mega-cap tech",
+        "$4.5T AI spending debate fuels dead-cat-bounce versus durable-bottom disagreement"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/divided",
+        "narrative/market-breadth",
+        "narrative/ai-capex"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": -5,
+      "summary": "Long-horizon 2027 S&P 500 sentiment on X is sharply polarized and nets slightly cautious, with Mike McGlone's widely engaged call for a 50% drawdown and distant Fed put clashing against Morgan Stanley's bullish 8,700 S&P 500 target. Institutional outlooks like JPMorgan's also flag mega-cap AI concentration risk after four years of gains, leaving conviction split heading into 2027.",
+      "key_narratives": [
+        "High-engagement bear call from Mike McGlone predicting a 50% drawdown in 2027 with a distant Fed put",
+        "Morgan Stanley's 8,700 S&P 500 target anchors the bullish 2027 earnings case",
+        "JPMorgan and strategists warn of mega-cap AI concentration and valuation risk into 2027"
+      ],
+      "tags": [
+        "horizon/long",
+        "crowd/polarized",
+        "narrative/2027-outlook",
+        "narrative/valuation"
+      ]
+    }
+  ]
+}
