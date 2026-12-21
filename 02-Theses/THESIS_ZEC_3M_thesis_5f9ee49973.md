@@ -6,10 +6,10 @@ horizon: 3M
 lane: STRATEGIC
 direction: RANGE
 conviction: 50
-version: 2
+version: 3
 status: ACTIVE
 visibility: PRIVATE
-updated_at: '2026-12-21 23:33:29.103325+00:00'
+updated_at: '2026-12-21 23:33:44.037297+00:00'
 tags:
 - asset/zec
 - horizon/midterm-1-6m
@@ -20,9 +20,9 @@ tags:
 - status/active
 ---
 
-# ZEC [3M] — RANGE (50% conviction | v2)
+# ZEC [3M] — RANGE (50% conviction | v3)
 
-**Hub:** [[ZEC]] | **Lane:** `STRATEGIC` | **Entry Ref:** `609.72` | **Target Zone:** `$660–$845 conditional recovery range`
+**Hub:** [[ZEC]] | **Lane:** `STRATEGIC` | **Entry Ref:** `719.72` | **Target Zone:** `$660–$845 conditional recovery range`
 **Invalidation:** UTC weekly close below $660 or above $845
 
 ## Probabilities
