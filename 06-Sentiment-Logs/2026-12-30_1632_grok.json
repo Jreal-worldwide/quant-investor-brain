@@ -1,0 +1,402 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -34,
+      "summary": "The last day of Bitcoin talk on X is defensive: posts flag a drop below $48,000 after BTC had been sitting near $48,700, call $47,000 the line in the sand under a macro head-and-shoulders, and warn that the short-term recovery should not be mistaken for a pump. Extreme Fear readings around 10 and a $12.62 million ETF outflow on December 29 keep the intraday mood bearish, even though a few notes of whale buying and sideways consolidation stop it from reading as outright panic.",
+      "key_narratives": [
+        "BTC slips below $48K",
+        "$47K line in the sand",
+        "recovery is not a pump",
+        "Extreme Fear near 10"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/defensive",
+        "narrative/bull-trap",
+        "narrative/extreme-fear"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -33,
+      "summary": "The 1–6 month Bitcoin conversation stays cautious: whale accumulation of roughly 117,000 to 350,000 BTC is repeatedly framed as no guarantee of a bottom, and MARA questions whether the 117,000 figure is fresh buying or quantum-wallet migration. Calls for a sweep of the lows, a bull-trap rally from the $42.5K area toward $49.5K, and ETF outflows outweigh the scattered accumulation optimism.",
+      "key_narratives": [
+        "whale accumulation may not mark the bottom",
+        "possible sweep of the lows",
+        "bull-trap rally warning",
+        "MARA questions whale figure"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/whale-accumulation",
+        "narrative/etf-flows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 16,
+      "summary": "Longer-cycle Bitcoin talk is mildly constructive: widely shared posts treat 2026 as the bear-market year of the four-year cycle and say the next buying cycle is days away, while BTC well below its 200-week moving average is compared with the 2022 bottom zone. That conviction is tempered by reminders that bottoms there took months, a bear market already around day 426–440, and 2027 forecasts that still span $25,000 to $150,000.",
+      "key_narratives": [
+        "four-year cycle points to a 2027 buying phase",
+        "below the 200-week moving average",
+        "cycle bottoms took months",
+        "wide 2027 forecast range"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "mood/constructive",
+        "narrative/200-week-ma"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -15,
+      "summary": "Intraday Ethereum talk is mildly bearish around $1,550–$1,574: a rebound from the $1,523 support is noted, but daily charts are described as slightly bearish and another weekly close below $1,600 is framed as a risk toward $1,446. Posts that ETH lost Tenkan support and sits in a bearish Ichimoku cloud keep the 24-hour mood cautious rather than panicked.",
+      "key_narratives": [
+        "ETH rebound toward $1,574",
+        "weekly close below $1,600 at risk",
+        "bearish Ichimoku cloud",
+        "$1,446 downside level"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/cautious",
+        "narrative/resistance-test"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -21,
+      "summary": "The swing Ethereum debate is cautious: one widely framed question asks whether $1,550 is a generational buying opportunity or a value trap, citing large stablecoin, DeFi and tokenized-asset balances against weak burn versus issuance. The 21Shares shutdown of its Ethereum staking ETF and broader crypto ETF outflow talk add to the defensive tone, while a 2027 base case near $2,050 is only a modest offset.",
+      "key_narratives": [
+        "$1,550 opportunity or value trap",
+        "ultrasound-money narrative challenged",
+        "21Shares ETH staking ETF shutdown",
+        "2027 target near $2,050"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/value-trap",
+        "narrative/etf-closures"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 9,
+      "summary": "Longer-horizon Ethereum posts lean slightly constructive on the post-quantum roadmap, including consensus-layer signatures targeted for Q1 2027 and Lido's January governance vote, alongside the network's stablecoin and tokenization footprint. The ETH-specific cycle sample is thinner and mixed, because the value-trap debate and the pause of attester slashings over AI security concerns keep structural enthusiasm in check.",
+      "key_narratives": [
+        "post-quantum consensus upgrade in 2027",
+        "stablecoin and tokenization footprint",
+        "value-trap debate",
+        "attester-slashing pause"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/quantum",
+        "sample/thinner",
+        "mood/slightly-constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -32,
+      "summary": "Solana's 24-hour X mood is bearish: technical posts have SOL consolidating near $60 after a sharp breakdown from about $122, still below the major EMAs, and Bitcoin slipping under $48,000 is described as weighing on the market. Security headlines dominate the rest of the sample, including Coinbase's $87.5 million Solana deposit-bug loss and the shutdown of the Solana lender Save, and much of the SOL sample is templated news alerts.",
+      "key_narratives": [
+        "SOL near $60 after breakdown from $122",
+        "Coinbase Solana deposit bug, $87.5M",
+        "Save lender shutdown",
+        "bearish EMA structure"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/bearish",
+        "narrative/security-incident",
+        "sample/spam-heavy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -27,
+      "summary": "The 1–6 month Solana conversation is cautious to bearish: posts say 21Shares is shutting its Solana staking ETF, cite about $224 million of ETF outflows and a Solana ETF liquidation headline, and note a roughly 52% yearly decline even as SOL holds above $60. A few reminders that the network is still active do not offset the flow and security damage in the swing narrative.",
+      "key_narratives": [
+        "21Shares SOL staking ETF shutdown",
+        "SOL ETF outflows",
+        "about 52% yearly decline",
+        "2026 described as brutal"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/etf-closures",
+        "narrative/yearly-drawdown"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": 5,
+      "summary": "Longer-term Solana talk is only slightly above neutral: posts argue the network improved in 2026 even as SOL became a worse-performing asset, and older notes cite Alpenglow finality, tokenized-asset growth and earlier spot-SOL ETF inflows, with DTCC integration planned for the second half of 2027. The SOL-specific cycle sample is thin and diluted by news templates, so this reading is tentative.",
+      "key_narratives": [
+        "network stronger than the token",
+        "Alpenglow and tokenized assets",
+        "DTCC integration H2 2027",
+        "cycle signal flagged on Solana"
+      ],
+      "tags": [
+        "horizon/long",
+        "sample/thin",
+        "narrative/network-vs-token",
+        "mood/neutral"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": -18,
+      "summary": "Hyperliquid's short-term X mood is negative after a US judge blocked approvals for certain stock perpetual contracts, with posts saying HYPE fell nearly 5% and one trader closing spot near $67.8 to short, calling the block a short-term narrative hit. Others call the drop a bear trap and say a mere 5% decline is an overreaction, so the mood is bearish but contested rather than capitulatory.",
+      "key_narratives": [
+        "US court blocks stock-perp approvals",
+        "HYPE drop of nearly 5%",
+        "short-term short after $67.8",
+        "bear-trap counterargument"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/bearish",
+        "narrative/regulation",
+        "narrative/bear-trap"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 7,
+      "summary": "The swing HYPE conversation is slightly positive because revenue and buybacks keep getting cited: a record $243.3 million in Q4 revenue, about $736 million over twelve months, and roughly $1.55 billion in cumulative buybacks, with HYPE up strongly across 2026 even after a 29% quarterly decline. Short-term damage from the stock-perps ruling and warnings that holiday longs were too bullish keep the mid-horizon mood from turning clearly bullish.",
+      "key_narratives": [
+        "record Q4 revenue",
+        "large cumulative buybacks",
+        "29% quarterly token decline",
+        "stock-perps ruling debate"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/buybacks",
+        "narrative/revenue",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 28,
+      "summary": "Longer-horizon Hyperliquid posts are constructive: holders describe stacking or weekly DCA because of real users, real revenue and fees returned through buybacks, and call it one of the few projects that held attention in a bear market. Structural posts also point to a partnership involving the owner of the New York Stock Exchange and to revenue-buyback models outperforming pure hype into 2027.",
+      "key_narratives": [
+        "real revenue and buybacks",
+        "DCA and stacking through the bear market",
+        "financial ecosystem beyond a perp DEX",
+        "revenue-buyback model into 2027"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "narrative/buybacks",
+        "mood/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 56,
+      "summary": "Zcash's 24-hour mood is strongly bullish: posts say ZEC rose about 13–15% in a day, climbed above $900 and touched about $950, driven by the Hinoki post-quantum proof system and roughly $17.9 million of Grayscale Zcash ETF inflows on December 29. A high-engagement warning not to fall in love with the quantum narrative and to sell rallies is the main counterweight, so this is strong enthusiasm rather than full mania.",
+      "key_narratives": [
+        "ZEC up about 15% in 24h above $900",
+        "Hinoki post-quantum upgrade",
+        "Grayscale ETF inflows",
+        "sell-the-rally warning"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/bullish",
+        "narrative/quantum",
+        "narrative/etf-inflows"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 42,
+      "summary": "The 1–6 month Zcash narrative is bullish: posts track a recovery from about $588 to the mid-$900s while much of the altcoin market bleeds, Syncracy Capital increasing its ZEC holdings, and Grayscale ETF inflows reported around $80.9 million for December. Privacy plus quantum resistance is described as the narrative people are paying for, though some traders still expect a bigger correction.",
+      "key_narratives": [
+        "recovery from about $588 toward $950",
+        "Syncracy increases ZEC holdings",
+        "December ETF inflows",
+        "privacy and quantum narrative"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bullish",
+        "narrative/etf-flows",
+        "narrative/privacy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 36,
+      "summary": "Longer-term Zcash talk is constructive around quantum-proof private payments, with Hinoki aimed at the NU9 upgrade and co-founder comments about making privacy proofs quantum-resistant within weeks, plus a full quantum-resistance target discussed for January 2027. Supply removal of 50,000 coins and Cypherpunk targeting 5% of ZEC support the structural story, while the correction warning keeps it short of euphoria.",
+      "key_narratives": [
+        "quantum-resistant private payments",
+        "NU9 upgrade path",
+        "supply removal",
+        "Cypherpunk accumulation target"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/quantum",
+        "narrative/privacy",
+        "mood/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -27,
+      "summary": "Gold's last-day X mood is bearish and cautious: posts say it is struggling to recover after a fresh monthly low near $3,530, is down about 1.7% since Monday night near $3,543, and is capped by a firmer dollar ahead of the Fed minutes. Expectations of another Fed hike and higher yields keep the short-term bias negative.",
+      "key_narratives": [
+        "fresh monthly low near $3,530",
+        "firmer dollar ahead of Fed minutes",
+        "Fed hike expectations",
+        "bearish short-term bias"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/bearish",
+        "narrative/fed",
+        "narrative/dollar"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -10,
+      "summary": "The 1–6 month gold conversation is mildly negative: posts say gold is heading for its worst annual performance since 2013, down more than 16% and far below the $5,594 record, as a 10-year yield above 5% and hike pricing weigh on a non-yielding asset. Central-bank buying, including China's 25th straight month, and calls that gold is attractive for a 2027 comeback keep the swing mood from being deeply bearish, while one bank scenario allows a lower low in the first half of 2027.",
+      "key_narratives": [
+        "worst annual performance since 2013",
+        "10-year yield above 5%",
+        "central-bank buying support",
+        "possible H1 2027 lower low"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/rates",
+        "narrative/central-banks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 25,
+      "summary": "Longer-horizon gold talk is constructive: posts frame 2027 as a year of strategic accumulation, cite Standard Chartered averaging $4,500 in early 2027 and expert talk of a rebound toward $5,000, and highlight Pierre Lassonde saying he could not be more bullish. Persistent central-bank diversification, debt concerns and hidden-buying estimates support that view, even though rate hikes are still described as an obstacle.",
+      "key_narratives": [
+        "2027 strategic accumulation",
+        "Standard Chartered $4,500 outlook",
+        "rebound toward $5,000",
+        "central-bank reserve diversification"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks",
+        "narrative/debasement",
+        "mood/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": -15,
+      "summary": "The last day of S&P 500 talk is mildly cautious: futures are described as steady to mixed while investors wait for the Fed minutes, after the December 29 session closed with the S&P 500 down 0.34%. A possible first Death Cross since April 2025 and a 10-year yield above 5% keep the tone defensive, though technology leading a premarket recovery and a still-calm VIX after the Cuba strikes limit the fear.",
+      "key_narratives": [
+        "Fed minutes as the catalyst",
+        "S&P 500 down 0.34% on Dec 29",
+        "Death Cross watch",
+        "10-year yield above 5%"
+      ],
+      "tags": [
+        "horizon/24h",
+        "mood/cautious",
+        "narrative/fed",
+        "narrative/death-cross"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -7,
+      "summary": "The 1–6 month stock-market conversation is slightly cautious: posts note that 58% of S&P 500 stocks fell, that the Nasdaq printed far more new lows than new highs, and that Warren Pies warns Wall Street may be underpricing 2027 risks if the Fed defends inflation credibility. Offsetting that, the index's forward P/E is described as cheaper than at the start of 2026 and equal-weight performance has held up better than the AI-heavy index.",
+      "key_narratives": [
+        "breadth warning as most stocks fell",
+        "Nasdaq new lows versus new highs",
+        "Fed credibility risk into 2027",
+        "forward P/E reset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/cautious",
+        "narrative/breadth",
+        "narrative/valuation"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 15,
+      "summary": "Longer-horizon S&P 500 talk is mildly constructive but split: 2027 calls circulating on X include 8,500, Fundstrat's 8,700 and Deutsche Bank figures of 8,200 to 9,000, helped by expected earnings growth, while another outlook sees a policy-led correction in the first half of 2027 before a recovery. Repeated copy-paste 2027 prediction posts inflate the bullish count, so the long reading stays moderate rather than euphoric.",
+      "key_narratives": [
+        "2027 targets from 8,200 to 9,000",
+        "earnings growth supports 2027",
+        "possible H1 2027 policy correction",
+        "rotation beyond big tech"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/2027-outlook",
+        "narrative/earnings",
+        "sample/repeated-posts"
+      ]
+    }
+  ]
+}
