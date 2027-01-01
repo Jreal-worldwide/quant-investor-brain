@@ -1,0 +1,361 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -26,
+      "summary": "On January 1, Bitcoin is discussed around $49,000 after the December 31 spike toward $51,700 failed to hold $50,000, with posts saying the move was a thin-liquidity short squeeze rather than a reversal. The 24-hour mood is bearish as relief rallies are described as sold into, long liquidations dominate, and a later forecast consensus turns slightly bearish, though there is no fresh panic spike.",
+      "key_narratives": [
+        "Failed hold above $50,000 after the year-end squeeze",
+        "Relief rallies sold into and long liquidations",
+        "Forecast consensus slightly bearish for Bitcoin"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/failed-breakout",
+        "crowd/fearful"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -34,
+      "summary": "Swing commentary keeps January bearish and says the bottom is not in, with one 2027 call expecting continued downside and a final capitulation toward $30,000 in the first half. Template DCA posts and accumulation-phase gauges are the main offset, but they sit beside extreme-fear readings near 19 and talk of no confirmed reversal, so the 1–6 month mood stays clearly negative.",
+      "key_narratives": [
+        "Bottom not in, possible final capitulation toward $30,000",
+        "January outlook described as bearish",
+        "DCA buy-zone calls as a limited offset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/capitulation",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 12,
+      "summary": "Cycle posts frame the drawdown as an accumulation phase, with Bitcoin still well under its 200-week average and some calls for a major bull market after a bottom between now and February or later in 2027. That longer-term conviction is tempered by discussion of Bitcoin's first back-to-back red calendar years and questions about whether the old cycle playbook still holds, leaving the 6–18 month mood only mildly constructive.",
+      "key_narratives": [
+        "Accumulation-phase and cycle-bottom debate",
+        "Long-term bullish calls after further pain",
+        "Two consecutive red years challenging the cycle playbook"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle",
+        "crowd/cautiously-constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -14,
+      "summary": "Ethereum is quoted near $1,595–$1,613 on January 1, down less than Bitcoin, and the latest daily forecast consensus says Ethereum has turned slightly bearish. Short-term chart posts still look for rejection and another dip, while ETF flow notes are mixed, so the 24-hour mood is mildly negative rather than panicked.",
+      "key_narratives": [
+        "Ethereum down modestly as Bitcoin slips below $50,000",
+        "Forecast consensus slightly bearish",
+        "Short setups and mixed ETF flow notes"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/mild-weakness",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -14,
+      "summary": "Swing posts say Ethereum has recovery momentum above the 20-day EMA after a bounce from about $1,292, but it remains below the 50, 100 and 200 EMAs, so the broader trend is still called bearish. Offsets include ETH/BTC breaking a 16-month downtrend and a trader closing an ETH short, which keeps the 1–6 month mood negative but less heavy than Bitcoin's.",
+      "key_narratives": [
+        "Recovery above the 20 EMA, broader EMA trend still bearish",
+        "ETH/BTC breakout from a 16-month downtrend",
+        "ETH short closed as a modest offset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/bearish-structure",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 20,
+      "summary": "Longer-horizon posts lean constructive on tokenization, stablecoin and real-network usage, with 2027 ETH scenarios around $3,600–$4,300, and on institutional demand alongside post-quantum work. One holder says they will accumulate heavily and that the light at the end of the tunnel is closer, so the 6–18 month mood is moderately positive despite the weak tape.",
+      "key_narratives": [
+        "Tokenization and real usage as the 2027 bull case",
+        "Institutional demand and post-quantum progress",
+        "Accumulation conviction after the bear market"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -20,
+      "summary": "Solana is discussed near $60–$61 on January 1, down about 1–2%, and a short-setup post marks the structure bearish after a roughly 3.5% slide. Recovery talk notes a bounce from about $54 toward the 20 EMA, but the 24-hour mood stays negative and the Solana-specific intraday sample is thinner than the Bitcoin tape around it.",
+      "key_narratives": [
+        "Solana near $60 after a down day",
+        "Short setup calling the structure bearish",
+        "Bounce from $54 support as a limited offset"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/bearish-structure",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -24,
+      "summary": "Swing posts say Solana remains below the 50, 100 and 200 EMAs, so the broader bearish structure is intact despite the recent recovery, and one January call is bearish below $64 with a $34 target. Spot Solana ETF inflows, including about $1.39 billion cumulative and small late-December additions, are the main counterweight, leaving the 1–6 month mood bearish.",
+      "key_narratives": [
+        "Broader bearish EMA structure still intact",
+        "Bearish below $64 with a $34 target",
+        "Solana ETF inflows as the offset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/bearish-structure",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": 2,
+      "summary": "Longer posts highlight Solana ETF demand, including 2026 spot ETF inflows while Bitcoin and Ethereum ETFs saw outflows, plus adoption, tokenization and quantum-safe plans, and one asks whether 2027 brings a new chapter. The Solana-specific cycle sample is thinner and sits against a roughly 53% 2026 decline, so the 6–18 month mood is mixed and close to neutral.",
+      "key_narratives": [
+        "Solana ETF inflows versus Bitcoin and Ethereum outflows",
+        "Adoption and tokenization questions for 2027",
+        "Large 2026 decline limiting cycle conviction"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/etf-adoption",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 18,
+      "summary": "Hyperliquid is quoted near $70–$71 on January 1, slightly up while Bitcoin, Ethereum and Solana fell, and short-term posts say buyers stepped back in with $74 as the next watch. Buyback updates show the Assistance Fund still buying, though a forecast consensus calls Hyperliquid mixed, so the 24-hour mood is moderately positive rather than euphoric.",
+      "key_narratives": [
+        "HYPE holding near $70 while majors slipped",
+        "Short-term strength and $74 as the next level",
+        "Ongoing Assistance Fund buybacks"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/relative-strength",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 24,
+      "summary": "Swing posts stress that buybacks held through December, about $83.5 million, and that HYPE finished 2026 up about 175%, with one January view bullish toward $90 and favoring spot accumulation. Whale commentary also says bearish whales on Hyperliquid are giving way to bullish ones, so the 1–6 month mood is constructive, with the mixed forecast consensus as the restraint.",
+      "key_narratives": [
+        "December buybacks held near $83.5 million",
+        "Relative strength and a bullish path toward $90",
+        "Whale positioning described as turning more bullish"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/buybacks",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 40,
+      "summary": "Longer posts treat Hyperliquid as a structural winner: users grew from 1.4 million to 3.7 million, 2026 fees and revenue were large, spot HYPE ETFs closed 2026 with about $288 million of cumulative net inflows, and staking is described as nearly 44% of original max supply. Comments on institutional OTC buying, restaking and 2027 US participation, plus HYPE/BTC all-time highs, make the 6–18 month mood clearly bullish.",
+      "key_narratives": [
+        "User growth, fees and buybacks as the fundamental case",
+        "Spot HYPE ETF inflows and institutional buying",
+        "2027 US participation and HYPE/BTC strength"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/adoption",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 34,
+      "summary": "Zcash is discussed back above $1,000 after a sharp weekly rally, tied to the planned post-quantum Hinoki upgrade and Grayscale ETF inflows, with one snapshot still near $1,026 though down about 2.5% on the day. The 24-hour mood is bullish on relative strength, but several near-identical posts repeat the same upgrade story, so the sample is somewhat repetitive.",
+      "key_narratives": [
+        "Zcash back above $1,000 after a strong week",
+        "Post-quantum Hinoki upgrade as the catalyst",
+        "Grayscale Zcash ETF inflows"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/relative-strength",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 38,
+      "summary": "Swing posts say Zcash beat Bitcoin by about 38% over 30 days, held above its 200-day average near $854, and drew notable Grayscale ETF demand, including a holiday week of about $20.5 million and a $27.7 million day on December 30. A minority calls the quantum story a pump and flags delisting risk, so the 1–6 month mood is bullish but not one-sided.",
+      "key_narratives": [
+        "Relative strength versus Bitcoin and the 200-day average",
+        "Grayscale ZEC ETF demand",
+        "Skepticism that the quantum rally is a pump"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/etf-flows",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 32,
+      "summary": "Longer posts frame Zcash in 2027 as a bet that financial privacy will matter, alongside limited supply and post-quantum development, and note it more than doubled in 2026 while Bitcoin fell about 43%. Caution remains around privacy rules, delisting risk and shielded pools not being quantum-safe until NU9, so the 6–18 month mood is positive without being euphoric.",
+      "key_narratives": [
+        "Privacy as a 2027 structural thesis",
+        "Post-quantum upgrade path and fixed supply",
+        "Delisting and shielded-pool caveats"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/privacy",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -12,
+      "summary": "Gold is discussed rebounding toward about $3,550–$3,580 after a weak 2026, but near-term commentary still calls it bearish because of hawkish Fed expectations, elevated yields and a stronger dollar. News-sentiment tracking is described as bearish, so the 24-hour mood is mildly negative despite the rebound and geopolitical support from higher oil.",
+      "key_narratives": [
+        "Rebound after gold's weak 2026",
+        "Hawkish Fed and yields weighing on the near term",
+        "Bearish gold news sentiment"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/hawkish-fed",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": 6,
+      "summary": "Over the next several months, posts note that January is historically gold's strongest month and that major banks have set 2027 targets well above current prices, while the 2026 drop of more than 18% is framed as improving risk-reward. Hawkish Fed minutes and further-hike fears still cap the swing mood, leaving the 1–6 month reading only slightly positive.",
+      "key_narratives": [
+        "January seasonality and bank 2027 recovery targets",
+        "2026 decline framed as better risk-reward",
+        "Further Fed-hike fears as the restraint"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/recovery-outlook",
+        "crowd/mixed"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 24,
+      "summary": "Longer posts point to central-bank buying, including about 675 tonnes in the first nine months of 2026, and to bank targets such as $4,500–$4,800 by late 2027 from JPMorgan, Goldman Sachs and Deutsche Bank. Structural demand and debt concerns are set against tighter policy, but the 6–18 month mood is constructive after the worst gold year since 2013.",
+      "key_narratives": [
+        "Central-bank buying as structural support",
+        "Bank targets well above spot for 2027",
+        "Worst annual drop since 2013 as the starting point"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks",
+        "crowd/constructive"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": -20,
+      "summary": "The last sessions of 2026 are described as a slide, with the S&P 500 down about 0.9% on December 31 and losses extended to a fourth straight day as oil jumped on Iran-strike talk and Fed minutes signaled further hikes. January 1 itself has no new cash session in the sample, so the short mood reflects that weak year-end tape: negative, driven by rates, oil and AI doubts, without a crash narrative.",
+      "key_narratives": [
+        "Fourth straight down day into the end of 2026",
+        "Hawkish Fed minutes, oil and Iran tensions",
+        "AI spending doubts weighing on sentiment"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/year-end-slide",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -8,
+      "summary": "Swing commentary says the S&P 500 ended 2026 up about 6.1% but after four straight losing months, and one 2027 call expects a choppy first half on Fed hikes and AI spending jitters before a stronger second half. The 1–6 month mood is therefore mildly negative, focused on near-term policy and oil pressure rather than a broken bull case.",
+      "key_narratives": [
+        "Four straight losing months despite a positive 2026",
+        "Choppy first half expected on Fed hikes and AI jitters",
+        "Rates and oil as the swing headwinds"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/choppy-outlook",
+        "crowd/cautious"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 22,
+      "summary": "2027 outlook posts are mostly constructive: the index closed 2026 near 7,266, Wall Street's median target is cited around 8,300, and other calls look for 8,000 or gains above 15%, with AI infrastructure and earnings as supports. Questions about what could derail the bull market and about mega-cap capex keep this from euphoria, but the 6–18 month mood is moderately positive.",
+      "key_narratives": [
+        "Wall Street 2027 targets above the 2026 close",
+        "AI infrastructure and earnings as the bull case",
+        "Capex concentration and derailment risks as caveats"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/2027-outlook",
+        "crowd/constructive"
+      ]
+    }
+  ]
+}
