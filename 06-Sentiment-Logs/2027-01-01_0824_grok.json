@@ -1,0 +1,342 @@
+{
+  "readings": [
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "short",
+      "score": -22,
+      "summary": "Bitcoin's year-end push to about $51,700 faded back below $50,000, with posts putting price near $49,100–$49,400, down roughly 3–4% on the day, and calling the move a rejection from the $51K–$54K supply zone. Hawkish Fed minutes, higher oil on Iran tensions and a bearish daily reversal keep the 24-hour mood negative, even though the drop is framed as a failed bounce rather than fresh capitulation.",
+      "key_narratives": [
+        "year-end bounce faded below $50K",
+        "rejection at $51K–$54K supply",
+        "hawkish Fed and oil pressure"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/failed-bounce"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "mid",
+      "score": -30,
+      "summary": "Swing posts stress that Bitcoin closed 2026 down about 44% near $49,300, the first back-to-back red calendar years, and that the bottom-sweep count still shows no confirmed reversal. Talk of another shakeout toward $33K–$34K and a 2027 thesis with a $30K–$40K bottom and a bearish first half keeps the 1–6 month mood bearish, though some posts argue the bear market may be in its final stretch.",
+      "key_narratives": [
+        "two consecutive red years",
+        "possible shakeout toward $33K–$34K",
+        "no confirmed reversal after bottom sweeps"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "BTC",
+      "horizon": "long",
+      "score": 16,
+      "summary": "Cycle posts map 2027 as a possible bottom year before the next multi-year advance, and several accounts say they plan to build long-term spot positions in BTC, ETH and SOL over the coming months. Institutional adoption is described as having surpassed bullish expectations, while a minority argues the break below the power-law floor may be more than a normal cycle, so long-term conviction is constructive rather than euphoric.",
+      "key_narratives": [
+        "2027 as cycle-bottom and accumulation year",
+        "institutional adoption exceeded expectations",
+        "power-law floor break disputed"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/cycle"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "short",
+      "score": -8,
+      "summary": "ETH is discussed around $1,586–$1,597, sitting on its 50-day average, with resistance cited near $1,602–$1,620 and a gravestone-doji close leaving the next move unconfirmed. Broader notes say Bitcoin's fade below $50,000 and hawkish macro pressure are weighing on the market, and Ethereum ETF additions of about 40,605 ETH are not enough to make the 24-hour tone positive.",
+      "key_narratives": [
+        "ETH pinned near $1,590 and the 50-day",
+        "resistance around $1,602–$1,620",
+        "market recovery unconfirmed"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/range"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "mid",
+      "score": -18,
+      "summary": "Swing commentary still treats the late-year crypto rebound as unconfirmed, with leverage contracting and selling pressure returning after Bitcoin gave back its breakout. Crypto VC funding down about 40% in 2026 and year-end notes that ETH fell roughly 49% leave the 1–6 month tone bearish, while ETH-specific swing debate is thinner than the technical range posts.",
+      "key_narratives": [
+        "relief rally unconfirmed",
+        "crypto VC funding down 40% in 2026",
+        "ETH down about 49% in 2026"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ETH",
+      "horizon": "long",
+      "score": 12,
+      "summary": "Longer ETH posts lean on tokenization: BlackRock's Ethereum BUIDL share class grew from $240 million to $1.53 billion in 30 days, and 2027 outlooks sketch bullish scenarios around $3,600–$4,300. Upgrade notes on retiring 0x00 staking credentials are operational rather than bullish, and ETH is still described as down about 49% in 2026, so structural conviction is only slightly positive.",
+      "key_narratives": [
+        "BlackRock BUIDL growth on Ethereum",
+        "2027 tokenization outlook",
+        "0x00 staking-credential migration"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/tokenization"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "short",
+      "score": -20,
+      "summary": "SOL is quoted near $59.78, down about 3.5% in 24 hours, with short-setup posts calling the structure bearish and noting a slip back below the $59.94–$61.36 range. A long-setup note sees basing in the $55.83–$59.29 demand zone and a 3-day MACD bullish crossover, but the SOL-specific tactical sample is mixed with spam and the net 24-hour mood is negative.",
+      "key_narratives": [
+        "SOL down about 3.5% near $60",
+        "bearish short-setup calls",
+        "demand-zone basing debate"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/pullback"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "mid",
+      "score": -32,
+      "summary": "Swing posts note SOL fell about 52% in 2026 even as US spot Solana funds took in roughly $620 million, and SOL Strategies cut its treasury from 440,600 to 282,000 SOL with much of the rest pledged as collateral. A 2027 thesis that puts a SOL bottom at $25–$40, plus 21Shares staking-ETF delays as liquidation approaches, keeps the 1–6 month mood clearly bearish.",
+      "key_narratives": [
+        "SOL down about 52% despite ETF inflows",
+        "SOL Strategies treasury sales",
+        "2027 bottom scenario at $25–$40"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SOL",
+      "horizon": "long",
+      "score": -4,
+      "summary": "A 2026 Solana DeFi recap cites more than $6 trillion in stablecoin transfers, about $1.3 billion in app revenue and tokenized-stock volume up 34x, and some posts plan to accumulate SOL spot for the next cycle. BlackRock's Solana BUIDL class shrank about 34% over 30 days, and the SOL-specific cycle sample is mixed with meme and contract-address posts, so long-term conviction reads slightly negative.",
+      "key_narratives": [
+        "Solana DeFi usage and app revenue",
+        "long-term spot accumulation plans",
+        "BlackRock BUIDL decline on Solana"
+      ],
+      "tags": [
+        "horizon/long",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "short",
+      "score": 18,
+      "summary": "HYPE is discussed around $70, above its 7-day and 30-day averages, with posts highlighting 3.7 million users, peak open interest of $18 billion and five new wallets withdrawing about $38.7 million of HYPE from exchanges. A federal-judge freeze on CFTC approvals for single-stock perpetuals is a regulatory cloud, but the 24-hour HYPE tone stays positive on revenue and buyback updates.",
+      "key_narratives": [
+        "HYPE holding near $70",
+        "user and open-interest growth",
+        "exchange withdrawals by new wallets"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/buybacks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "mid",
+      "score": 16,
+      "summary": "Swing posts say December buybacks of about $83.5 million nearly matched November and that Hyperliquid bought HYPE on all 30 days of the month, while a record 2026 monthly revenue of $86.4 million closed the year. HYPE is described as down about 24% from around $92, and the single-stock perpetual approval freeze is a caveat, but buyback resilience keeps the 1–6 month mood modestly constructive.",
+      "key_narratives": [
+        "December buybacks held near $83.5M",
+        "record monthly revenue $86.4M",
+        "pullback from about $92"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/buybacks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "HYPE",
+      "horizon": "long",
+      "score": 32,
+      "summary": "Year-end posts put HYPE up about 175% in 2026, first among major coins, while Bitcoin lost about 44%, and cite roughly $739 million of HYPE burned during the year with most revenue routed into buybacks. One review notes protocol revenue fell about 11% even as price rose sharply, so structural conviction is clearly positive without being mania.",
+      "key_narratives": [
+        "HYPE up about 175% in 2026",
+        "buyback-driven tokenomics",
+        "revenue leadership versus falling alts"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/revenue"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "short",
+      "score": 52,
+      "summary": "Zcash back above $1,000 dominated the tactical feed, with posts citing gains of about 15% in a day and roughly 24–40% on the week after the Hinoki post-quantum upgrade plan. Grayscale's Zcash ETF inflow of $27.7 million on December 30, whale withdrawals and short liquidations kept the 24-hour mood strongly bullish, though several of the loudest posts were repeated copies.",
+      "key_narratives": [
+        "ZEC back above $1,000",
+        "Hinoki post-quantum upgrade",
+        "Grayscale Zcash ETF inflows"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/breakout"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "mid",
+      "score": 42,
+      "summary": "Swing posts say Zcash nearly doubled in 2026 while Bitcoin lost about 44%, and that ZEC and NEAR captured about 97% of December trading across new US altcoin ETFs. Cumulative Grayscale ZEC ETF inflows are cited around $261 million, while a minority asks whether privacy is the 2027 trade or a last-gasp spike, so the 1–6 month mood is strongly positive but not one-sided mania.",
+      "key_narratives": [
+        "ZEC nearly doubled in 2026",
+        "selective altcoin ETF demand",
+        "privacy as a 2027 narrative"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bullish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "ZEC",
+      "horizon": "long",
+      "score": 40,
+      "summary": "The longer thesis centers on Hinoki quantum-resistant proofs for shielded payments targeted for January 2027, plus a record 59.3% shielded-transaction share and the first US Zcash ETF. Posts treating privacy plus post-quantum security as the structural trade support conviction, while the $5,000 ZEC call is speculative and the sample includes repeated copies of the same breakout note.",
+      "key_narratives": [
+        "post-quantum privacy roadmap",
+        "shielded-transaction adoption",
+        "regulated ETF access"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/privacy"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "short",
+      "score": -14,
+      "summary": "Tactical gold posts focus on Fed rate-hike fears and gold heading for its worst annual loss since 2013, even after a gain of about 1.6% on Thursday that left it near $3,580. Minutes suggesting further hikes are read as a reason for more gold shorts, and much of the gold search sample was unrelated Iran central-bank crypto seizure news, so the 24-hour mood is mildly negative on a thinner clean sample.",
+      "key_narratives": [
+        "worst annual gold loss since 2013",
+        "Fed hike expectations",
+        "small Thursday rebound"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/rates",
+        "sample/thin"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "mid",
+      "score": -12,
+      "summary": "Gold is described as down about 17–18% in 2026 and roughly 36% below its January record, with an 87% probability priced for a January Fed hike and the dollar at a 22-month high. Central-bank buying and comments that the rate-driven sell-off may have peaked sit beside those headwinds, leaving the 1–6 month mood slightly negative.",
+      "key_narratives": [
+        "gold down about 18% in 2026",
+        "January hike odds and dollar strength",
+        "central-bank buying as offset"
+      ],
+      "tags": [
+        "horizon/mid",
+        "narrative/rates"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "GOLD",
+      "horizon": "long",
+      "score": 24,
+      "summary": "Longer posts stay constructive for 2027, citing Deutsche Bank's $4,500 end-2027 call, WisdomTree's roughly $4,800 target by Q3 2027, and about 675 tonnes of central-bank purchases in the first nine months of 2026. Debt, reserve diversification and a better risk-reward after the 2026 correction support the secular case, though analysts warn the first half of 2027 could stay volatile.",
+      "key_narratives": [
+        "bank targets well above spot for 2027",
+        "central-bank reserve diversification",
+        "correction improved long-term risk-reward"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/central-banks"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "short",
+      "score": -28,
+      "summary": "The S&P 500 closed the final 2026 session down about 0.9% near 7,266, its fourth straight losing day, as hawkish Fed minutes, surging oil on Iran tensions and AI-valuation concerns weighed. Death-cross comments and a third straight close under the 50-day and 200-day averages keep the tactical mood clearly negative, with US cash markets shut for New Year's Day.",
+      "key_narratives": [
+        "fourth straight losing session",
+        "hawkish Fed minutes and oil spike",
+        "close below 50-day and 200-day averages"
+      ],
+      "tags": [
+        "horizon/24h",
+        "narrative/year-end-selloff"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "mid",
+      "score": -24,
+      "summary": "Swing commentary flags a death cross, a failed Santa rally, and a 2027 technical outlook that calls bull-market exhaustion, with the index about 7.1% below its October record and breadth weaker than the headline. The 10-year yield closing 2026 above 5% and an 87% chance of a January hike keep the 1–6 month tone bearish, even though the S&P 500 still finished 2026 up about 6.1%.",
+      "key_narratives": [
+        "death cross and failed Santa rally",
+        "10-year yield above 5%",
+        "bull-market exhaustion warnings"
+      ],
+      "tags": [
+        "horizon/mid",
+        "crowd/bearish"
+      ]
+    },
+    {
+      "source": "grok_bot",
+      "asset": "SP500",
+      "horizon": "long",
+      "score": 12,
+      "summary": "2027 outlook posts tilt mildly constructive: Citi's year-end target is cited at 8,300, Siegel expects stocks up 6–10% with earnings growth above 10%, and Street targets run from JPMorgan's 7,700 to Deutsche Bank's 9,000 with a median near 8,300. AI and tech adoption remain a favored 2027 theme, while higher yields and exhaustion calls keep long-term conviction only modestly positive.",
+      "key_narratives": [
+        "Street 2027 targets above the close",
+        "earnings growth and AI adoption",
+        "yields as a constraint"
+      ],
+      "tags": [
+        "horizon/long",
+        "narrative/2027-outlook"
+      ]
+    }
+  ]
+}
